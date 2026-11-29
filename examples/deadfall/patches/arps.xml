@@ -1,0 +1,147 @@
+<patch>
+  <devices>
+    <clock id="clock" bpm="110" />
+    <divider id="dChord" n="4" />
+    <chord-walker id="walker" moves="P L LR PLP LPR" />
+    <random-gate id="rgKick" />
+    <rng id="rngKick" max="7" />
+    <divider id="dSync" n="16" />
+    <toggle id="toggle" />
+    <divider id="dLoop" n="11" />
+    <or id="orKick" />
+    <matrix id="mDrum" height="8">
+      <row>x...x...x...x...</row>
+      <row>x.......x.......</row>
+      <row>x...x...x.x.x...</row>
+      <row>x..x..x..x..x...</row>
+      <row>x...x...x...x.x.</row>
+      <row>x.x.x.x.x.x.x.x.</row>
+      <row>x.....x...x.....</row>
+      <row>x.x.x.x.x.x.x.xx</row>
+    </matrix>
+    <arpeggiator id="arpDrum" range="1" pattern="1" count="1" gate="0.05" root="C2" />
+    <synth id="synthKick" voices="4" attack="0.001" decay="0.4" gain="0.6" source="sample" instrument="drum" />
+    <transpose id="trPad" />
+    <voicer id="voicerPad" notes="1, 3{0.7}, 5, 8{0.5}, 10{0.5}, 12{0.5}" />
+    <synth id="synthPad" voices="12" attack="0.3" decay="0.5" release="3" gain="0.1" sustain="0.7" source="sample" instrument="pad" />
+    <transpose id="trBass" octaves="1" semitones="4" />
+    <voicer id="voicerBass" notes="1" root="A1" />
+    <synth id="synthBass" voices="4" attack="0.01" decay="0.4" release="0.5" sustain="0.7" source="sample" instrument="bass" />
+    <random-gate id="rgRnd" />
+    <rng id="rngRnd" max="7" />
+    <matrix id="mHits" height="8">
+      <row>x.x.x.x.x.x.x.x.</row>
+      <row>xxxxxxxxxxxxxxxx</row>
+      <row>..x...x...x...x.</row>
+      <row>x...x...x...x..x</row>
+      <row>x.xxx.x.x.xxx.x.</row>
+      <row>xx.xxx.xxx.xx..x</row>
+      <row>....x.......x...</row>
+      <row>x.x.x.x.x.x.x.xx</row>
+    </matrix>
+    <humanize id="humHits" max="37" />
+    <arpeggiator id="arpHat" range="8" pattern="3" count="1" root="C6" />
+    <synth id="synthHat" voices="6" attack="0.001" decay="0.4" gain="0.25" source="sample" instrument="stones" />
+    <filter id="filterHat" freq="1500" q="1.5" />
+    <mixer id="mixer" channels="7" mix="false" gain0="0.5021628" gain1="0.61967665" solo3="true" gain6="0.85736597" />
+    <wander-mixer id="wander" channels="7" speed="0.08" radius="0.45" normalize="true" bypass="true" seed="1" />
+    <echo id="echo" feedback="0.65000004" time="0.75" />
+    <gain id="gain" gain="1.999999" />
+    <granular id="gWind" grains="9" min="5" max="8" gain="0.45" seed="1" file="instruments/ambience/wind.ogg" />
+    <granular id="gRain" grains="15" min="3" max="6" gain="0.4" seed="3" file="instruments/ambience/rain.ogg" />
+    <granular id="gRumble" grains="10" gain="0.4" seed="4" file="instruments/ambience/anna_rumble.ogg" />
+    <mixer id="finalMix" channels="1" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="539.6476,-58.417988">
+      <global port="16th" name="clock.16th" />
+      <global port="half" name="clock.half" />
+      <global port="out" name="tick" />
+    </node>
+    <node id="dChord" pos="595.23596,203.92207" />
+    <node id="walker" pos="649.8125,442.30722">
+      <global port="chord" name="chord-walker" />
+    </node>
+    <node id="rgKick" pos="711.723,135.47241" />
+    <node id="rngKick" pos="907.9051,179.50124" />
+    <node id="dSync" pos="820.4463,239.09918" />
+    <node id="toggle" pos="698.69415,312.8345" />
+    <node id="dLoop" pos="790.562,312.17358" />
+    <node id="orKick" pos="924.20667,241.7273" />
+    <node id="mDrum" pos="899,49" />
+    <node id="arpDrum" pos="1189.7988,34.597755" />
+    <node id="synthKick" pos="1356,63" />
+    <node id="trPad" pos="1102,-118" />
+    <node id="voicerPad" pos="1320,-92" />
+    <node id="synthPad" pos="1492,-17" />
+    <node id="trBass" pos="1415,233" />
+    <node id="voicerBass" pos="1517,233" />
+    <node id="synthBass" pos="1617,229" />
+    <node id="rgRnd" pos="928.4215,502.06613" />
+    <node id="rngRnd" pos="1029.74,500.1942" />
+    <node id="mHits" pos="958.51135,330.48834" />
+    <node id="humHits" pos="1509.5538,557.34717" />
+    <node id="arpHat" pos="1733.2064,571.8761" />
+    <node id="synthHat" pos="1838.0908,566.3058" />
+    <node id="filterHat" pos="2004.3718,531.60333" />
+    <node id="mixer" pos="2084,297" />
+    <node id="wander" pos="2291.415,281.7811" />
+    <node id="echo" pos="2461,315" />
+    <node id="gain" pos="2647,311" />
+    <node id="gWind" pos="1704.586,300.86972" />
+    <node id="gRain" pos="1702.4203,363.69327" />
+    <node id="gRumble" pos="1706.0652,426.00848" />
+    <node id="finalMix" pos="2818,307.00003" />
+    <node id="master" pos="3025,315.00003" />
+  </visuals>
+  <links>
+    <link from="clock.16th" to="dSync.in" />
+    <link from="clock.16th" to="toggle.in" />
+    <link from="clock.16th" to="mHits.in" />
+    <link from="dChord.out" to="walker.tick" />
+    <link from="dChord.out" to="rgKick.in" />
+    <link from="dChord.out" to="rgRnd.in" />
+    <link from="walker.chord" to="trPad.in" />
+    <link from="walker.chord" to="trBass.in" />
+    <link from="rngKick.out" to="mDrum.select" />
+    <link from="dSync.out" to="orKick.in0" />
+    <link from="toggle.out" to="dLoop.in" />
+    <link from="dLoop.out" to="orKick.in1" />
+    <link from="orKick.out" to="mDrum.restart" />
+    <link from="mDrum.out" to="arpDrum.in" />
+    <link from="arpDrum.note" to="synthKick.note" />
+    <link from="synthKick.out" to="mixer.in0" />
+    <link from="trPad.out" to="voicerPad.chord" />
+    <link from="voicerPad.note" to="synthPad.note" />
+    <link from="synthPad.out" to="mixer.in1" />
+    <link from="trBass.out" to="voicerBass.chord" />
+    <link from="voicerBass.note" to="synthBass.note" />
+    <link from="synthBass.out" to="mixer.in2" />
+    <link from="rgRnd.out" to="rngRnd.tick" />
+    <link from="rngRnd.out" to="mHits.select" />
+    <link from="humHits.out" to="arpHat.in" />
+    <link from="arpHat.note" to="synthHat.note" />
+    <link from="synthHat.out" to="filterHat.in" />
+    <link from="filterHat.out" to="mixer.in3" />
+    <link from="mixer.out0" to="wander.in0" />
+    <link from="mixer.out1" to="wander.in1" />
+    <link from="mixer.out2" to="wander.in2" />
+    <link from="mixer.out3" to="wander.in3" />
+    <link from="wander.out" to="echo.in" />
+    <link from="echo.out" to="gain.in" />
+    <link from="gain.out" to="finalMix.in0" />
+    <link from="finalMix.out" to="master.in" />
+    <link from="clock.half" to="echo.tick" />
+    <link from="clock.half" to="dChord.in" />
+    <link from="gWind.out" to="mixer.in4" />
+    <link from="gRain.out" to="mixer.in5" />
+    <link from="gRumble.out" to="mixer.in6" />
+    <link from="mixer.out4" to="wander.in4" />
+    <link from="mixer.out5" to="wander.in5" />
+    <link from="mixer.out6" to="wander.in6" />
+    <link from="mHits.out" to="humHits.in" />
+    <link from="rgKick.out" to="rngKick.tick" />
+    <link from="clock.16th" to="mDrum.in" />
+  </links>
+</patch>

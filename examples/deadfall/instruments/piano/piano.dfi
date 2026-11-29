@@ -1,0 +1,4 @@
+<!-- Single-sample piano (one wav, resampled by note vs the C4 root). -->
+<instrument>
+  <sample file="piano.ogg" note="C4" />
+</instrument>

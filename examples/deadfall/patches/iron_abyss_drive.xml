@@ -1,0 +1,189 @@
+<patch>
+  <devices>
+    <clock id="clock" bpm="20" />
+    <arpeggiator id="melody" pattern="4 4 4 4 4 6 6 5 7 7 7 7 7 6 6 6 4 4 4 4 9 9 8 8 10 10 7 7 7 7 5 6 6 4 4 4" count="36" gate="1" root="G3" />
+    <gate-seq id="rests" pattern=".....xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxx" />
+    <poly id="padPoly" voices="4" />
+    <pitch-cv id="padPitch" root="D4" />
+    <osc id="padSawLow" freq="291.96994" wave="saw" />
+    <osc id="padSawHigh" freq="295.7" wave="saw" />
+    <osc id="padOctave" freq="587.33" />
+    <mixer id="padMix" channels="3" gain0="0.5" gain1="0.5" gain2="0.2" />
+    <adsr id="padEnv" attack="4" decay="0.01" sustain="1" release="4" />
+    <mul id="padAmp" />
+    <perlin id="padBright" rate="0.04" octaves="2" seed="4" />
+    <mixer id="padBrightSum" gain1="1.6" />
+    <filter id="padFilter" freq="976.27954" q="1.0113276" depth="0.6" mode="lowpass" />
+    <gain id="padGain" gain="0.19" />
+    <osc id="droneSub" freq="36.71" />
+    <osc id="pulseLfo" freq="0.24" />
+    <lerp id="pulseDepth" out-min="0.5" />
+    <mul id="subPulse" />
+    <osc id="droneD2" freq="73.42" wave="saw" />
+    <osc id="droneD2Wide" freq="73.72" wave="saw" />
+    <osc id="droneA2" freq="110" />
+    <osc id="droneD3" freq="146.83" />
+    <osc id="droneA3" freq="220.4" />
+    <mixer id="droneMid" channels="5" gain0="0.36063823" gain1="0.34285226" gain2="0.3230901" gain3="0.2618274" gain4="0.29344687" />
+    <perlin id="droneWander" rate="0.05" octaves="1" seed="7" />
+    <mixer id="droneBrightSum" gain1="2" />
+    <filter id="droneFilter" freq="1000.9287" q="1.0223955" depth="0.5" mode="lowpass" />
+    <filter id="gritLowCut" freq="67.43255" q="3.9781377" mode="highpass" />
+    <drive id="grit" drive="5" bias="1" mix="0.3" />
+    <filter id="gritHighCut" freq="996.23694" q="2.2960432" mode="lowpass" />
+    <mixer id="droneBus" gain0="0.93769336" />
+    <perlin id="swellLfo" rate="0.05" octaves="1" seed="11" />
+    <lerp id="swellDepth" out-min="0.45" />
+    <mul id="droneSwell" />
+    <gain id="droneGain" gain="0.55000013" />
+    <noise id="airNoise" color="pink" seed="19" />
+    <filter id="airLow" freq="1800" q="0.7" mode="highpass" />
+    <filter id="airHigh" freq="3500" q="0.7" mode="lowpass" />
+    <mul id="airGust" />
+    <gain id="airGain" gain="0.2" />
+    <motion id="tilt" />
+    <knob id="kBright" value="0.07999982" min="-1" />
+    <knob id="kGrit" value="0.11999982" min="-1" />
+    <knob id="kPulse" value="0" min="-1" />
+    <knob id="kGust" value="0" />
+    <mixer id="brightIn" />
+    <mixer id="gritIn" channels="3" gain2="0.3" />
+    <perlin id="gritWander" rate="0.03" octaves="1" seed="23" />
+    <lerp id="gritRange" out-min="1" out-max="5" />
+    <mixer id="pulseIn" />
+    <lerp id="pulseRate" out-min="0.08" out-max="0.4" />
+    <mixer id="gustIn" />
+    <lerp id="gustLevel" in-min="0" out-min="0.5" out-max="3" />
+    <mixer id="bus" channels="3" gain0="0.6510403" gain1="0.8796283" gain2="0.8680542" />
+    <reverb id="room" room="0.93" damp="0.6" wet="0.45" />
+    <gain id="mainGain" gain="0.8" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="425.70862,-159.08551" />
+    <node id="melody" pos="629.1926,-283.15753" />
+    <node id="rests" pos="1197,17" />
+    <node id="padPoly" pos="1966.0947,42.95082" />
+    <node id="padPitch" pos="1685.0265,377.65152" />
+    <node id="padSawLow" pos="1877.6471,330.6093" />
+    <node id="padSawHigh" pos="1879.3534,414.0105" />
+    <node id="padOctave" pos="1877.6052,487.68298" />
+    <node id="padMix" pos="2063.501,423.9998" />
+    <node id="padEnv" pos="2041.0298,320.04892" />
+    <node id="padAmp" pos="2227.8848,408.74933" />
+    <node id="padBright" pos="1978,-97" />
+    <node id="padBrightSum" pos="2134.119,-104.70674" />
+    <node id="padFilter" pos="2155,2" />
+    <node id="padGain" pos="2300,48" />
+    <node id="droneSub" pos="176.47397,362.35223" />
+    <node id="pulseLfo" pos="86,1117" />
+    <node id="pulseDepth" pos="200,550" />
+    <node id="subPulse" pos="400,450" />
+    <node id="droneD2" pos="415.05896,555.86957" />
+    <node id="droneD2Wide" pos="439.81363,645.5421" />
+    <node id="droneA2" pos="462.3557,727.79004" />
+    <node id="droneD3" pos="435.77563,809.5801" />
+    <node id="droneA3" pos="449.0354,929.7592" />
+    <node id="droneMid" pos="600,650" />
+    <node id="droneWander" pos="600,850" />
+    <node id="droneBrightSum" pos="720,900" />
+    <node id="droneFilter" pos="800,650" />
+    <node id="gritLowCut" pos="950,650" />
+    <node id="grit" pos="1100,650" />
+    <node id="gritHighCut" pos="1250,650" />
+    <node id="droneBus" pos="1400,560" />
+    <node id="swellLfo" pos="1300,836" />
+    <node id="swellDepth" pos="1450,784" />
+    <node id="droneSwell" pos="1550,600" />
+    <node id="droneGain" pos="1700,620" />
+    <node id="airNoise" pos="1964.4174,780.7574" />
+    <node id="airLow" pos="2130.9846,781.1874" />
+    <node id="airHigh" pos="2263.399,750.5103" />
+    <node id="airGust" pos="2437.9521,853.13257" />
+    <node id="airGain" pos="2507.3027,728.14087" />
+    <node id="tilt" pos="-500,700" />
+    <node id="kBright" pos="-500,890.6936" />
+    <node id="kGrit" pos="-500,1000" />
+    <node id="kPulse" pos="-525.4356,1096.8973" />
+    <node id="kGust" pos="-500,1200" />
+    <node id="brightIn" pos="-121.67625,767.2105" />
+    <node id="gritIn" pos="-250,1000" />
+    <node id="gritWander" pos="-422,1068" />
+    <node id="gritRange" pos="-50,1000" />
+    <node id="pulseIn" pos="-250,1150" />
+    <node id="pulseRate" pos="-50,1150" />
+    <node id="gustIn" pos="-250,1300" />
+    <node id="gustLevel" pos="-50,1300" />
+    <node id="bus" pos="2478.4321,496.4748" />
+    <node id="room" pos="2711.996,548.01855" />
+    <node id="mainGain" pos="2851.1357,540.2754" />
+    <node id="master" pos="2992.8738,535.63855" />
+  </visuals>
+  <links>
+    <link from="clock.half" to="melody.in" />
+    <link from="melody.note" to="rests.in" />
+    <link from="rests.out" to="padPoly.note" />
+    <link from="padPoly.send" to="padPitch.in" />
+    <link from="padPoly.send" to="padEnv.note" />
+    <link from="padPitch.out" to="padSawLow.fm" />
+    <link from="padPitch.out" to="padSawHigh.fm" />
+    <link from="padPitch.out" to="padOctave.fm" />
+    <link from="padSawLow.out" to="padMix.in0" />
+    <link from="padSawHigh.out" to="padMix.in1" />
+    <link from="padOctave.out" to="padMix.in2" />
+    <link from="padMix.out" to="padAmp.a" />
+    <link from="padEnv.out" to="padAmp.b" />
+    <link from="padAmp.out" to="padPoly.return" />
+    <link from="padPoly.out" to="padFilter.in" />
+    <link from="padBright.out" to="padBrightSum.in0" />
+    <link from="brightIn.out" to="padBrightSum.in1" />
+    <link from="padBrightSum.out" to="padFilter.fmod" />
+    <link from="padFilter.out" to="padGain.in" />
+    <link from="padGain.out" to="bus.in1" />
+    <link from="droneSub.out" to="subPulse.a" />
+    <link from="pulseLfo.out" to="pulseDepth.in" />
+    <link from="pulseDepth.out" to="subPulse.b" />
+    <link from="subPulse.out" to="droneBus.in0" />
+    <link from="droneD2.out" to="droneMid.in0" />
+    <link from="droneD2Wide.out" to="droneMid.in1" />
+    <link from="droneA2.out" to="droneMid.in2" />
+    <link from="droneD3.out" to="droneMid.in3" />
+    <link from="droneA3.out" to="droneMid.in4" />
+    <link from="droneMid.out" to="droneFilter.in" />
+    <link from="droneWander.out" to="droneBrightSum.in0" />
+    <link from="brightIn.out" to="droneBrightSum.in1" />
+    <link from="droneBrightSum.out" to="droneFilter.fmod" />
+    <link from="droneFilter.out" to="gritLowCut.in" />
+    <link from="gritLowCut.out" to="grit.in" />
+    <link from="gritRange.out" to="grit.drive" />
+    <link from="grit.out" to="gritHighCut.in" />
+    <link from="gritHighCut.out" to="droneBus.in1" />
+    <link from="droneBus.out" to="droneSwell.a" />
+    <link from="swellLfo.out" to="swellDepth.in" />
+    <link from="swellDepth.out" to="droneSwell.b" />
+    <link from="droneSwell.out" to="droneGain.in" />
+    <link from="droneGain.out" to="bus.in0" />
+    <link from="airNoise.out" to="airLow.in" />
+    <link from="airLow.out" to="airHigh.in" />
+    <link from="airHigh.out" to="airGust.a" />
+    <link from="gustLevel.out" to="airGust.b" />
+    <link from="airGust.out" to="airGain.in" />
+    <link from="airGain.out" to="bus.in2" />
+    <link from="tilt.y" to="brightIn.in0" />
+    <link from="kBright.out" to="brightIn.in1" />
+    <link from="tilt.x" to="gritIn.in0" />
+    <link from="kGrit.out" to="gritIn.in1" />
+    <link from="gritWander.out" to="gritIn.in2" />
+    <link from="gritIn.out" to="gritRange.in" />
+    <link from="tilt.z" to="pulseIn.in0" />
+    <link from="kPulse.out" to="pulseIn.in1" />
+    <link from="pulseIn.out" to="pulseRate.in" />
+    <link from="pulseRate.out" to="pulseLfo.freq" />
+    <link from="tilt.spin" to="gustIn.in0" />
+    <link from="kGust.out" to="gustIn.in1" />
+    <link from="gustIn.out" to="gustLevel.in" />
+    <link from="bus.out" to="room.in" />
+    <link from="room.out" to="mainGain.in" />
+    <link from="mainGain.out" to="master.in" />
+  </links>
+</patch>

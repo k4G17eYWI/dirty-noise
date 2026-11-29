@@ -1,0 +1,6 @@
+<!-- Bass-drum layers (all rooted at C2; a note picks one at random). -->
+<instrument>
+  <sample file="bassdrum_hit_f.ogg" note="C2" />
+  <sample file="drum1.ogg" note="C2" />
+  <sample file="drum2.ogg" note="C2" />
+</instrument>

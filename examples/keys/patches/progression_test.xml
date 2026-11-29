@@ -1,0 +1,43 @@
+<patch>
+  <devices>
+    <clock id="clock" bpm="40" />
+    <progression id="p2" chords="Cm Ab Cm Db" moves="P R" />
+    <voicer id="voicerPad" notes="1, 3{0.7}, 5, 8{0.5}, 10{0.5}, 12{0.5}" />
+    <synth id="piano" voices="12" decay="1.2" release="0.5" gain="0.45" sustain="0.25" source="sample" instrument="piano" />
+    <voicer id="voicerBass" notes="1" root="A1" />
+    <synth id="bass" voices="4" attack="0.01" decay="0.4" release="0.5" sustain="0.7" source="sample" instrument="bass" />
+    <mixer id="mixer" gain1="0.7" />
+    <reverb id="reverb" room="0.85" damp="0.4" />
+    <gain id="gain" gain="0.8" />
+    <global-out id="master" />
+    <transpose id="dd7ff84f" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="-213.9999,111.00003" />
+    <node id="p2" pos="92.144,54.928047" />
+    <node id="voicerPad" pos="470.61902,106.895386" />
+    <node id="piano" pos="860,110" />
+    <node id="voicerBass" pos="660,270">
+      <global port="note" name="voicer" />
+    </node>
+    <node id="bass" pos="860,270" />
+    <node id="mixer" pos="1060,180" />
+    <node id="reverb" pos="1240,180" />
+    <node id="gain" pos="1420,180" />
+    <node id="master" pos="1600,180" />
+    <node id="dd7ff84f" pos="762.59985,197.77623" />
+  </visuals>
+  <links>
+    <link from="clock.quarter" to="p2.tick" />
+    <link from="voicerPad.note" to="piano.note" />
+    <link from="piano.out" to="mixer.in0" />
+    <link from="voicerBass.note" to="bass.note" />
+    <link from="bass.out" to="mixer.in1" />
+    <link from="mixer.out" to="reverb.in" />
+    <link from="reverb.out" to="gain.in" />
+    <link from="gain.out" to="master.in" />
+    <link from="p2.chord" to="voicerPad.chord" />
+    <link from="p2.chord" to="voicerBass.chord" />
+    <link from="voicerBass.note" to="dd7ff84f.in" />
+  </links>
+</patch>

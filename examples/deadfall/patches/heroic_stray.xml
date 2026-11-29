@@ -1,0 +1,106 @@
+<patch>
+  <devices>
+    <clock id="clock" />
+    <divider id="d16" />
+    <divider id="d8" />
+    <divider id="d4" />
+    <divider id="dhalf" />
+    <divider id="dwhole" />
+    <progression id="prog" chords="G D Em C" seed="4" />
+    <divider id="dprog" n="4" />
+    <voicer id="voicerCh" notes="1, 5, 8, 10, 12" />
+    <matrix id="strumSeq" height="1">
+      <row>xx.xxx.xx.xxx.xx</row>
+    </matrix>
+    <strum id="strum" />
+    <humanize id="padHum" max="25" />
+    <vel-rand id="padVel" />
+    <synth id="synthCh" voices="48" attack="0.003" decay="0.6" release="0.12" gain="0.1" source="sample" instrument="domra" />
+    <voicer id="voicerBass" notes="1" root="A2" />
+    <synth id="synthBass" voices="4" attack="0.004" decay="0" release="0.4" sustain="1" source="sample" instrument="domra" />
+    <divider id="drw" n="6" />
+    <intval id="rwN" value="5" />
+    <command id="dprogResetCommand" cmd="trigger" action="reset" />
+    <command id="rwNRewindCommand" cmd="trigger" action="rewind" />
+    <arpeggiator id="arp" pattern="1 3 5 8 10 12 10 8 5 8 12 13 12 10 8 5" count="16" gate="0.7" root="A4" />
+    <random-gate id="stretchGate" prob="0.2" />
+    <stretch id="stretch" seed="2" />
+    <humanize id="arpHum" max="25" />
+    <vel-rand id="arpVel" />
+    <synth id="synthArp" attack="0.003" decay="0" release="0.25" gain="0.22" sustain="1" source="sample" instrument="domra" />
+    <mixer id="mixer" channels="3" gain1="0.7" gain2="0.7" />
+    <reverb id="reverb" room="0.85" damp="0.4" wet="0.1" />
+    <gain id="gain" gain="0.8" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="100,60" />
+    <node id="d16" pos="100,170" />
+    <node id="d8" pos="100,280" />
+    <node id="d4" pos="100,390" />
+    <node id="dhalf" pos="100,500" />
+    <node id="dwhole" pos="100,610" />
+    <node id="prog" pos="125,767" />
+    <node id="dprog" pos="320,170" />
+    <node id="voicerCh" pos="320,280" />
+    <node id="strumSeq" pos="320,500" />
+    <node id="strum" pos="540,60" />
+    <node id="padHum" pos="540,170" />
+    <node id="padVel" pos="540,280" />
+    <node id="synthCh" pos="760,60" />
+    <node id="voicerBass" pos="320,390" />
+    <node id="synthBass" pos="760,170" />
+    <node id="drw" pos="320,610" />
+    <node id="rwN" pos="540,390" />
+    <node id="dprogResetCommand" pos="430,335" />
+    <node id="rwNRewindCommand" pos="540,445" />
+    <node id="arp" pos="540,500" />
+    <node id="stretchGate" pos="540,610" />
+    <node id="stretch" pos="760,280" />
+    <node id="arpHum" pos="760,390" />
+    <node id="arpVel" pos="760,500" />
+    <node id="synthArp" pos="760,610" />
+    <node id="mixer" pos="980,280" />
+    <node id="reverb" pos="1160,280" />
+    <node id="gain" pos="1340,280" />
+    <node id="master" pos="1520,280" />
+  </visuals>
+  <links>
+    <link from="clock.out" to="d16.in" />
+    <link from="clock.out" to="strumSeq.in" />
+    <link from="d16.out" to="d8.in" />
+    <link from="d16.out" to="drw.in" />
+    <link from="d16.out" to="arp.in" />
+    <link from="d16.out" to="stretchGate.in" />
+    <link from="d8.out" to="d4.in" />
+    <link from="d4.out" to="dhalf.in" />
+    <link from="dhalf.out" to="dwhole.in" />
+    <link from="dwhole.out" to="prog.tick" />
+    <link from="dwhole.out" to="dprog.in" />
+    <link from="prog.chord" to="voicerCh.chord" />
+    <link from="prog.chord" to="voicerBass.chord" />
+    <link from="prog.chord" to="arp.in" />
+    <link from="dprog.out" to="dprogResetCommand.in" />
+    <link from="dprogResetCommand.out" to="arp.in" />
+    <link from="voicerCh.note" to="strum.in" />
+    <link from="strumSeq.out" to="strum.tick" />
+    <link from="strum.out" to="padHum.in" />
+    <link from="padHum.out" to="padVel.in" />
+    <link from="padVel.out" to="synthCh.note" />
+    <link from="synthCh.out" to="mixer.in0" />
+    <link from="voicerBass.note" to="synthBass.note" />
+    <link from="synthBass.out" to="mixer.in1" />
+    <link from="drw.out" to="rwN.in" />
+    <link from="rwN.out" to="rwNRewindCommand.in" />
+    <link from="rwNRewindCommand.out" to="arp.in" />
+    <link from="arp.note" to="stretch.in" />
+    <link from="stretchGate.out" to="stretch.active" />
+    <link from="stretch.out" to="arpHum.in" />
+    <link from="arpHum.out" to="arpVel.in" />
+    <link from="arpVel.out" to="synthArp.note" />
+    <link from="synthArp.out" to="mixer.in2" />
+    <link from="mixer.out" to="reverb.in" />
+    <link from="reverb.out" to="gain.in" />
+    <link from="gain.out" to="master.in" />
+  </links>
+</patch>

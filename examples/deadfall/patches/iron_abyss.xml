@@ -1,0 +1,125 @@
+<patch>
+  <devices>
+    <clock id="clock" bpm="20" />
+    <arpeggiator id="melody" pattern="4 4 4 4 4 6 6 5 7 7 7 7 7 6 6 6 4 4 4 4 9 9 8 8 10 10 7 7 7 7 5 6 6 4 4 4" count="36" gate="1" root="G3" />
+    <gate-seq id="rests" pattern=".....xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxx" />
+    <poly id="padPoly" voices="4" />
+    <pitch-cv id="padPitch" root="D4" />
+    <osc id="padSawLow" freq="291.97" wave="saw" />
+    <osc id="padSawHigh" freq="295.7" wave="saw" />
+    <osc id="padOctave" freq="587.33" />
+    <mixer id="padMix" channels="3" gain0="0.5" gain1="0.5" gain2="0.2" />
+    <adsr id="padEnv" attack="4" decay="0.01" sustain="1" release="4" />
+    <mul id="padAmp" />
+    <perlin id="padBright" rate="0.04" octaves="2" seed="4" />
+    <filter id="padFilter" freq="650" q="0.7" depth="0.6" mode="lowpass" />
+    <gain id="padGain" gain="0.34" />
+    <osc id="droneSub" freq="36.71" />
+    <osc id="pulseLfo" freq="0.24" />
+    <lerp id="pulseDepth" out-min="0.5" />
+    <mul id="subPulse" />
+    <osc id="droneD2" freq="73.42" wave="saw" />
+    <osc id="droneD2Wide" freq="73.72" wave="saw" />
+    <osc id="droneA2" freq="110" />
+    <osc id="droneD3" freq="146.83" />
+    <osc id="droneA3" freq="220.4" />
+    <mixer id="droneMix" channels="6" gain0="0.93769336" gain1="0.36063823" gain2="0.34285226" gain3="0.3230901" gain4="0.2618274" gain5="0.29344687" />
+    <perlin id="droneWander" rate="0.05" octaves="1" seed="7" />
+    <filter id="droneFilter" freq="600" q="0.8" depth="0.5" mode="lowpass" />
+    <perlin id="swellLfo" rate="0.05" octaves="1" seed="11" />
+    <lerp id="swellDepth" out-min="0.45" />
+    <mul id="droneSwell" />
+    <gain id="droneGain" gain="0.55000013" />
+    <noise id="airNoise" color="pink" seed="19" />
+    <filter id="airLow" freq="1800" q="0.7" mode="highpass" />
+    <filter id="airHigh" freq="3500" q="0.7" mode="lowpass" />
+    <gain id="airGain" gain="0.1" />
+    <mixer id="bus" channels="3" />
+    <reverb id="room" room="0.93" damp="0.6" wet="0.45" />
+    <gain id="mainGain" gain="0.8" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="465.70938,17.388458" />
+    <node id="melody" pos="662.1344,36.848595" />
+    <node id="rests" pos="1197,17" />
+    <node id="padPoly" pos="1966.0947,42.95082" />
+    <node id="padPitch" pos="1685.0265,377.65152" />
+    <node id="padSawLow" pos="1877.6471,330.6093" />
+    <node id="padSawHigh" pos="1879.3534,414.0105" />
+    <node id="padOctave" pos="1877.6052,487.68298" />
+    <node id="padMix" pos="2063.501,423.9998" />
+    <node id="padEnv" pos="2041.0298,320.04892" />
+    <node id="padAmp" pos="2227.8848,408.74933" />
+    <node id="padBright" pos="1978,-97" />
+    <node id="padFilter" pos="2155,2" />
+    <node id="padGain" pos="2300,48" />
+    <node id="droneSub" pos="0,400" />
+    <node id="pulseLfo" pos="0,550" />
+    <node id="pulseDepth" pos="200,550" />
+    <node id="subPulse" pos="400,450" />
+    <node id="droneD2" pos="415.05896,555.86957" />
+    <node id="droneD2Wide" pos="439.81363,645.5421" />
+    <node id="droneA2" pos="462.3557,727.79004" />
+    <node id="droneD3" pos="446.77563,832.5801" />
+    <node id="droneA3" pos="449.0354,929.7592" />
+    <node id="droneMix" pos="600,650" />
+    <node id="droneWander" pos="600,850" />
+    <node id="droneFilter" pos="800,650" />
+    <node id="swellLfo" pos="773,836" />
+    <node id="swellDepth" pos="881,784" />
+    <node id="droneSwell" pos="1000,650" />
+    <node id="droneGain" pos="1200,650" />
+    <node id="airNoise" pos="1958.2704,885.2586" />
+    <node id="airLow" pos="2130.9846,781.1874" />
+    <node id="airHigh" pos="2263.399,750.5103" />
+    <node id="airGain" pos="2385.214,680.5906" />
+    <node id="bus" pos="2523.4124,560.732" />
+    <node id="room" pos="2711.996,548.01855" />
+    <node id="mainGain" pos="2851.1357,540.2754" />
+    <node id="master" pos="2992.8738,535.63855" />
+  </visuals>
+  <links>
+    <link from="clock.half" to="melody.in" />
+    <link from="melody.note" to="rests.in" />
+    <link from="rests.out" to="padPoly.note" />
+    <link from="padPoly.send" to="padPitch.in" />
+    <link from="padPoly.send" to="padEnv.note" />
+    <link from="padPitch.out" to="padSawLow.fm" />
+    <link from="padPitch.out" to="padSawHigh.fm" />
+    <link from="padPitch.out" to="padOctave.fm" />
+    <link from="padSawLow.out" to="padMix.in0" />
+    <link from="padSawHigh.out" to="padMix.in1" />
+    <link from="padOctave.out" to="padMix.in2" />
+    <link from="padMix.out" to="padAmp.a" />
+    <link from="padEnv.out" to="padAmp.b" />
+    <link from="padAmp.out" to="padPoly.return" />
+    <link from="padPoly.out" to="padFilter.in" />
+    <link from="padBright.out" to="padFilter.fmod" />
+    <link from="padFilter.out" to="padGain.in" />
+    <link from="padGain.out" to="bus.in1" />
+    <link from="droneSub.out" to="subPulse.a" />
+    <link from="pulseLfo.out" to="pulseDepth.in" />
+    <link from="pulseDepth.out" to="subPulse.b" />
+    <link from="subPulse.out" to="droneMix.in0" />
+    <link from="droneD2.out" to="droneMix.in1" />
+    <link from="droneD2Wide.out" to="droneMix.in2" />
+    <link from="droneA2.out" to="droneMix.in3" />
+    <link from="droneD3.out" to="droneMix.in4" />
+    <link from="droneA3.out" to="droneMix.in5" />
+    <link from="droneMix.out" to="droneFilter.in" />
+    <link from="droneWander.out" to="droneFilter.fmod" />
+    <link from="droneFilter.out" to="droneSwell.a" />
+    <link from="swellLfo.out" to="swellDepth.in" />
+    <link from="swellDepth.out" to="droneSwell.b" />
+    <link from="droneSwell.out" to="droneGain.in" />
+    <link from="droneGain.out" to="bus.in0" />
+    <link from="airNoise.out" to="airLow.in" />
+    <link from="airLow.out" to="airHigh.in" />
+    <link from="airHigh.out" to="airGain.in" />
+    <link from="airGain.out" to="bus.in2" />
+    <link from="bus.out" to="room.in" />
+    <link from="room.out" to="mainGain.in" />
+    <link from="mainGain.out" to="master.in" />
+  </links>
+</patch>

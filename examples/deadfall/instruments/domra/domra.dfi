@@ -1,0 +1,13 @@
+<instrument>
+  <sample file="E4_H-001.ogg" note="E4" />
+  <sample file="G4_H-001.ogg" note="G4" />
+  <sample file="A4_H-001.ogg" note="A4" />
+  <sample file="C5_H-001.ogg" note="C5" />
+  <sample file="D5_H-001.ogg" note="D5" />
+  <sample file="F5_H-001.ogg" note="F5" />
+  <sample file="G5_H-001.ogg" note="G5" />
+  <sample file="A5_H-001.ogg" note="A5" />
+  <sample file="C6_H-001.ogg" note="C6" />
+  <sample file="D6_H-001.ogg" note="D6" />
+  <sample file="E6_H-001.ogg" note="E6" />
+</instrument>

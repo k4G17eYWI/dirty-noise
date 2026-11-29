@@ -1,0 +1,12 @@
+<!-- Stone-hit layers (all rooted at C6; a note picks one at random). -->
+<instrument>
+  <sample file="stone1.ogg" note="C6" />
+  <sample file="stone2.ogg" note="C6" />
+  <sample file="stone3.ogg" note="C6" />
+  <sample file="stone4.ogg" note="C6" />
+  <sample file="stone5.ogg" note="C6" />
+  <sample file="stone6.ogg" note="C6" />
+  <sample file="stone7.ogg" note="C6" />
+  <sample file="stone8.ogg" note="C6" />
+  <sample file="stone9.ogg" note="C6" />
+</instrument>

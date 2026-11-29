@@ -1,0 +1,28 @@
+<patch>
+  <devices>
+    <keyboard id="keys" low="C3" />
+    <synth id="piano" decay="0.4" release="0.4" gain="0.4" sustain="0.6" source="sample" instrument="piano" />
+    <keyboard id="bassKeys" low="C1" />
+    <synth id="bass" decay="0.4" release="0.3" gain="0.5" sustain="0.8" source="sample" instrument="bass" />
+    <mixer id="mix" />
+    <reverb id="reverb" room="0.5" damp="0.4" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="keys" pos="100,200" />
+    <node id="piano" pos="420,200" />
+    <node id="bassKeys" pos="100,300" />
+    <node id="bass" pos="420,300" />
+    <node id="mix" pos="620,250" />
+    <node id="reverb" pos="800,250" />
+    <node id="master" pos="980,250" />
+  </visuals>
+  <links>
+    <link from="keys.note" to="piano.note" />
+    <link from="bassKeys.note" to="bass.note" />
+    <link from="piano.out" to="mix.in0" />
+    <link from="bass.out" to="mix.in1" />
+    <link from="mix.out" to="reverb.in" />
+    <link from="reverb.out" to="master.in" />
+  </links>
+</patch>

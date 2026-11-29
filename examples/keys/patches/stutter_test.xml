@@ -1,0 +1,135 @@
+<patch>
+  <devices>
+    <clock id="clock" />
+    <matrix id="kickSeq" height="1">
+      <row>x...x...x...x...</row>
+    </matrix>
+    <arpeggiator id="kickArp" range="1" pattern="1" count="1" gate="0.05" root="C2" />
+    <synth id="kick" voices="4" attack="0.001" decay="0.4" gain="0.6" source="sample" instrument="drum" />
+    <matrix id="hatSeq" height="1">
+      <row>..x...x...x.x.x.</row>
+    </matrix>
+    <arpeggiator id="hatArp" range="8" pattern="3" count="1" root="C6" />
+    <synth id="hat" voices="6" attack="0.001" decay="0.4" gain="0.25" source="sample" instrument="stones" />
+    <command id="leadArpRewindCommand" cmd="trigger" action="rewind" />
+    <command id="leadArpSnapCommand" cmd="trigger" action="snap" />
+    <command id="leadArpNudgeCommand" cmd="trigger" action="nudge" />
+    <arpeggiator id="leadArp" pattern="1 10 10 10 12 6 5 5" count="8" gate="0.6" root="A4" />
+    <synth id="lead" release="0.3" sustain="0.3" source="sample" instrument="piano" />
+    <mixer id="mix" channels="3" />
+    <button id="stutterButton" />
+    <command id="stutterRestartCommand" cmd="trigger" action="restart" />
+    <divider id="stutterRestart" n="7" />
+    <gate-seq id="stutterSteps" init="off" pattern="x...x..........." />
+    <mixer id="stutterHold" />
+    <stutter id="stutter" length="0.075" />
+    <command id="stutter2RestartCommand" cmd="trigger" action="restart" />
+    <divider id="stutter2Restart" n="5" />
+    <gate-seq id="stutter2Steps" init="off" pattern="..x.x..........." />
+    <mixer id="stutter2Hold" />
+    <stutter id="stutter2" length="0.035" />
+    <random-gate id="lengthChance" />
+    <rng id="lengthPick" type="float" max="0.04" />
+    <reverb id="reverb" room="0.84999996" damp="0.4" />
+    <gain id="gain" gain="0.9" />
+    <global-out id="master" />
+    <random-gate id="0d1b269b" />
+    <rng id="79fd9389" type="float" max="0.28" seed="1" />
+    <divider id="f23e24f6" n="3" />
+    <random-gate id="a59faa47" />
+    <random-gate id="be2dd569" />
+    <echo id="e5a5fcaa" feedback="0.65000004" time="0.6" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="-59.326153,639.453">
+      <global port="16th" name="clock.16th" />
+      <global port="8th" name="clock.8th" />
+      <global port="half" name="clock.half" />
+      <global port="quarter" name="clock.quarter" />
+      <global port="whole" name="clock.whole" />
+    </node>
+    <node id="kickSeq" pos="220,40" />
+    <node id="kickArp" pos="440,40" />
+    <node id="kick" pos="640,40" />
+    <node id="hatSeq" pos="220,200" />
+    <node id="hatArp" pos="440,200" />
+    <node id="hat" pos="640,200" />
+    <node id="leadArpRewindCommand" pos="367.73,412.13" />
+    <node id="leadArpSnapCommand" pos="309.69,359.57" />
+    <node id="leadArpNudgeCommand" pos="309.69,399.57" />
+    <node id="leadArp" pos="440,360" />
+    <node id="lead" pos="640,360" />
+    <node id="mix" pos="840,200" />
+    <node id="stutterButton" pos="917.8502,746.4229" />
+    <node id="stutterRestart" pos="400,780" />
+    <node id="stutterRestartCommand" pos="530,780" />
+    <node id="stutterSteps" pos="658,654" />
+    <node id="stutterHold" pos="982,608" />
+    <node id="stutter" pos="1205.5326,375.03125" />
+    <node id="stutter2Restart" pos="400,940" />
+    <node id="stutter2RestartCommand" pos="530,940" />
+    <node id="stutter2Steps" pos="658,860" />
+    <node id="stutter2Hold" pos="1032.7899,729.02185" />
+    <node id="stutter2" pos="1240,556" />
+    <node id="lengthChance" pos="897.9154,401.76428" />
+    <node id="lengthPick" pos="1008.3543,405.0617" />
+    <node id="reverb" pos="1435.1421,545.21326" />
+    <node id="gain" pos="1669.9465,531.97815" />
+    <node id="master" pos="1795.7227,519.7179" />
+    <node id="0d1b269b" pos="858.43726,487.045" />
+    <node id="79fd9389" pos="1026.1035,523.0307" />
+    <node id="f23e24f6" pos="295.46088,464.26312" />
+    <node id="a59faa47" pos="183.49648,462.07034" />
+    <node id="be2dd569" pos="179.37796,359.1481" />
+    <node id="e5a5fcaa" pos="1554.0364,620.3719" />
+  </visuals>
+  <links>
+    <link from="clock.16th" to="kickSeq.in" />
+    <link from="clock.16th" to="hatSeq.in" />
+    <link from="clock.16th" to="leadArp.in" />
+    <link from="kickSeq.out" to="kickArp.in" />
+    <link from="kickArp.note" to="kick.note" />
+    <link from="kick.out" to="mix.in0" />
+    <link from="hatSeq.out" to="hatArp.in" />
+    <link from="hatArp.note" to="hat.note" />
+    <link from="hat.out" to="mix.in1" />
+    <link from="leadArp.note" to="lead.note" />
+    <link from="lead.out" to="mix.in2" />
+    <link from="mix.out" to="stutter.in" />
+    <link from="clock.16th" to="stutterSteps.in" />
+    <link from="clock.16th" to="stutterRestart.in" />
+    <link from="stutterRestart.out" to="stutterRestartCommand.in" />
+    <link from="stutterRestartCommand.out" to="stutterSteps.in" />
+    <link from="stutterSteps.gate" to="stutterHold.in0" />
+    <link from="stutterButton.held" to="stutterHold.in1" />
+    <link from="stutterHold.out" to="stutter.hold" />
+    <link from="clock.16th" to="stutter2Steps.in" />
+    <link from="clock.16th" to="stutter2Restart.in" />
+    <link from="stutter2Restart.out" to="stutter2RestartCommand.in" />
+    <link from="stutter2RestartCommand.out" to="stutter2Steps.in" />
+    <link from="stutter2Steps.gate" to="stutter2Hold.in0" />
+    <link from="stutterButton.held" to="stutter2Hold.in1" />
+    <link from="stutter2Hold.out" to="stutter2.hold" />
+    <link from="stutter.out" to="stutter2.in" />
+    <link from="stutter2.out" to="reverb.in" />
+    <link from="clock.quarter" to="lengthChance.in" />
+    <link from="lengthChance.out" to="lengthPick.tick" />
+    <link from="lengthPick.out" to="stutter.length" />
+    <link from="gain.out" to="master.in" />
+    <link from="clock.quarter" to="0d1b269b.in" />
+    <link from="0d1b269b.out" to="79fd9389.tick" />
+    <link from="79fd9389.out" to="stutter2.length" />
+    <link from="f23e24f6.out" to="leadArpRewindCommand.in" />
+    <link from="leadArpRewindCommand.out" to="leadArp.in" />
+    <link from="a59faa47.out" to="f23e24f6.in" />
+    <link from="clock.16th" to="a59faa47.in" />
+    <link from="be2dd569.out" to="leadArpSnapCommand.in" />
+    <link from="leadArpSnapCommand.out" to="leadArp.in" />
+    <link from="clock.16th" to="be2dd569.in" />
+    <link from="be2dd569.out" to="leadArpNudgeCommand.in" />
+    <link from="leadArpNudgeCommand.out" to="leadArp.in" />
+    <link from="reverb.out" to="e5a5fcaa.in" />
+    <link from="e5a5fcaa.out" to="gain.in" />
+    <link from="clock.whole" to="e5a5fcaa.tick" />
+  </links>
+</patch>
