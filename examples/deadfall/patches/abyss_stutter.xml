@@ -11,22 +11,31 @@
     </matrix>
     <arpeggiator id="hatArp" range="8" pattern="1" count="1" root="C6" />
     <synth id="hat" voices="6" attack="0.001" decay="0.4" gain="0.25" source="sample" instrument="stones" />
-    <command id="leadArpRewindCommand" cmd="trigger" action="rewind" />
-    <command id="leadArpSnapCommand" cmd="trigger" action="snap" />
-    <command id="leadArpNudgeCommand" cmd="trigger" action="nudge" />
+    <command id="leadArpRewindCommand" action="rewind" />
+    <command id="leadArpSnapCommand" action="snap" />
+    <command id="leadArpNudgeCommand" action="nudge" />
     <arpeggiator id="leadArp" pattern="1 10 10 10 12 6 5 5" count="8" gate="0.6" root="A9" />
     <synth id="lead" release="0.3" sustain="0.3" source="sample" instrument="piano" />
-    <mixer id="mix" channels="3" gain0="0.93026716" gain1="0.92448014" gain2="0.27154243" />
     <button id="stutterButton" />
     <command id="stutterRestartCommand" action="restart" />
     <divider id="stutterRestart" n="7" />
     <gate-seq id="stutterSteps" init="off" pattern="x...x..........." />
-    <mixer id="stutterHold" />
+    <mixer id="stutterHold">
+      <names>
+        <i />
+        <i />
+      </names>
+    </mixer>
     <stutter id="stutter" length="0.075" />
     <command id="stutter2RestartCommand" action="restart" />
     <divider id="stutter2Restart" n="5" />
     <gate-seq id="stutter2Steps" init="off" pattern="..x.x..........." />
-    <mixer id="stutter2Hold" />
+    <mixer id="stutter2Hold">
+      <names>
+        <i />
+        <i />
+      </names>
+    </mixer>
     <stutter id="stutter2" length="0.035" />
     <random-gate id="lengthChance" />
     <rng id="lengthPick" type="float" max="0.04" />
@@ -37,22 +46,32 @@
     <divider id="f23e24f6" n="3" />
     <random-gate id="a59faa47" />
     <random-gate id="be2dd569" />
-    <echo id="e5a5fcaa" feedback="0.65000004" time="0.6" />
-    <clock id="abyssClock" bpm="20" />
-    <arpeggiator id="melody" pattern="4 4 4 4 4 6 6 5 7 7 7 7 7 6 6 6 4 4 4 4 9 9 8 8 10 10 7 7 7 7 5 6 6 4 4 4" count="36" gate="1" root="G3" />
-    <gate-seq id="rests" pattern=".....xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxx" />
+    <echo id="e5a5fcaa" feedback="0.65000004" time="0.75" />
+    <arpeggiator id="melody" pattern="4 4 4 4 4 6 6 5 7 7 7 7 7 6 6 6 4 4 4 4 9 9 8 8 10 10 7 7 7 7 5 6 6 4 2 4" count="36" gate="1" root="G3" />
+    <gate-seq id="rests" size="15" pattern=".....xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxx" />
     <poly id="padPoly" voices="4" />
     <pitch-cv id="padPitch" root="D4" />
-    <osc id="padSawLow" freq="291.9699" wave="saw" />
+    <osc id="padSawLow" freq="291.97" wave="saw" />
     <osc id="padSawHigh" freq="295.7" wave="saw" />
     <osc id="padOctave" freq="587.33" />
-    <mixer id="padMix" channels="3" gain0="0.5" gain1="0.5" gain2="0.2" />
+    <mixer id="padMix" channels="3" gain0="0.5" gain1="0.5" gain2="0.2">
+      <names>
+        <i />
+        <i />
+        <i />
+      </names>
+    </mixer>
     <adsr id="padEnv" attack="8" decay="4.0473676" sustain="1" release="8" />
     <mul id="padAmp" />
     <perlin id="padBright" rate="0.04" octaves="2" seed="4" />
-    <mixer id="padBrightSum" gain1="1.6" />
+    <mixer id="padBrightSum" gain1="1.6">
+      <names>
+        <i />
+        <i />
+      </names>
+    </mixer>
     <filter id="padFilter" freq="890.5995" q="1.097493" depth="0.6" mode="lowpass" />
-    <gain id="padGain" gain="0.19" />
+    <pitch-cv id="dronePitch" root="D1" />
     <osc id="droneSub" freq="36.71" />
     <osc id="pulseLfo" freq="0.24" />
     <lerp id="pulseDepth" out-min="0.5" />
@@ -62,142 +81,180 @@
     <osc id="droneA2" freq="110" />
     <osc id="droneD3" freq="146.83" />
     <osc id="droneA3" freq="220.4" />
-    <mixer id="droneMid" channels="5" gain0="0.36063823" gain1="0.34285226" gain2="0.3230901" gain3="0.2618274" gain4="0.29344687" />
+    <mixer id="droneMid" channels="5" gain0="0.36063823" gain1="0.34285226" gain2="0.3230901" gain3="0.2618274" gain4="0.29344687">
+      <names>
+        <i />
+        <i />
+        <i />
+        <i />
+        <i />
+      </names>
+    </mixer>
     <perlin id="droneWander" rate="0.37000003" octaves="1" seed="7" />
     <filter id="droneFilter" freq="448.1491" q="1.9935105" depth="0.5" mode="lowpass" />
-    <filter id="gritLowCut" freq="193.09798" q="2.9638543" depth="0.5" mode="lowpass" />
-    <drive id="grit" shape="fuzz" drive="5" bias="1" mix="0.3" />
-    <filter id="gritHighCut" freq="1243.7188" q="0.41691738" />
-    <mixer id="droneBus" gain0="0.93769336" />
-    <perlin id="swellLfo" rate="0.05" octaves="1" seed="11" />
+    <filter id="gritLowCut" freq="80" mode="highpass" />
+    <drive id="grit" shape="fuzz" drive="1.553335" bias="1" mix="0.6095244" />
+    <filter id="gritHighCut" freq="1243.7188" q="0.41691738" mode="lowpass" />
+    <mixer id="droneBus" gain0="0.93769336">
+      <names>
+        <i />
+        <i />
+      </names>
+    </mixer>
+    <perlin id="swellLfo" rate="0.13695207" seed="11" />
     <lerp id="swellDepth" out-min="0.45" />
     <mul id="droneSwell" />
-    <gain id="droneGain" gain="0.55000013" />
     <noise id="airNoise" color="pink" seed="19" />
     <filter id="airLow" freq="1800" q="0.7" mode="highpass" />
     <filter id="airHigh" freq="3500" q="0.7" mode="lowpass" />
-    <mul id="airGust" />
-    <gain id="airGain" gain="0.2" />
-    <knob id="kGrit" value="0.11999982" min="-1" />
-    <knob id="kPulse" value="0" min="-1" />
-    <knob id="kGust" value="0" />
-    <mixer id="gritIn" channels="3" gain2="0.3" />
-    <perlin id="gritWander" rate="0.03" octaves="1" seed="23" />
-    <lerp id="gritRange" out-min="1" out-max="5" />
-    <mixer id="pulseIn" />
-    <lerp id="pulseRate" out-min="0.08" out-max="0.4" />
-    <mixer id="gustIn" />
-    <lerp id="gustLevel" in-min="0" out-min="0.5" out-max="3" />
-    <mixer id="bus" channels="3" gain0="0.6510403" gain1="0.8796283" gain2="0.8680542" />
-    <reverb id="room" room="0.93" damp="0.6" wet="0.45" />
-    <gain id="mainGain" gain="0.8" />
-    <mixer id="hybridMix" />
+    <mixer id="hybridMix" channels="6" loops="1" loop0="1" loop1="1" gain2="0.6065591" loop2="1" gain3="0.183035" gain4="0.58184457" gain5="0.037201658" loop5="1">
+      <names>
+        <i />
+        <i />
+        <i />
+        <i />
+        <i val="bass" />
+        <i />
+      </names>
+    </mixer>
     <global-out id="master" />
-    <lerp id="39543f91" out-min="-5" out-max="10" />
-    <perlin id="0bc807b8" rate="0.36000004" />
-    <lerp id="8e23747a" out-min="-5" out-max="10" />
-    <gain id="21c4e06f" gain="19.749985" />
+    <lerp id="39543f91" out-min="-1" out-max="2" />
+    <wander-mixer id="9138337b" channels="7" split="true" />
+    <gate-seq id="d0eb0abf" pattern="xxxx.xx.x.x.x..x" />
+    <mul id="c141ab74" />
+    <reverb id="28f598b9" room="0" wet="0.47" />
+    <slew id="697aba52" time="0.005" />
+    <divider id="1c73f872" />
+    <reverb id="1ae5ff5a" room="0.95000005" damp="0.7" wet="0.37" />
+    <gate-seq id="66c2f92f" pattern="x...x.x.xxxx...." />
+    <mul id="fd86bc5e" />
+    <slew id="f1c5d813" time="0.005" />
+    <echo id="43856f56" feedback="0.65000004" time="0.35000002" />
+    <command id="04bb44cd" action="flip_one" />
+    <random-gate id="0f4a6e1c" />
+    <command id="04a191fc" action="block" />
+    <random-gate id="829936df" prob="0.10190483" />
+    <command id="82fee062" action="flip_one" />
+    <random-gate id="18488546" />
+    <command id="93a0af10" action="block" />
+    <random-gate id="7984e93e" prob="0.10190483" />
+    <arpeggiator id="f4243710" pattern="1 1 1 8 8 8 1 1 1 5 5 4 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1" count="36" gate="1" root="G1" />
+    <command id="058f87b0" action="rewind" />
+    <command id="342d7886" action="snap" />
+    <command id="a9ec9d71" action="nudge" />
+    <divider id="9e5ebcab" n="3" />
+    <random-gate id="f9184de0" prob="0.049999963" />
+    <random-gate id="293653df" prob="0.05" />
   </devices>
   <visuals>
-    <node id="clock" pos="-59.326153,639.453">
+    <node id="clock" pos="617.7892,100.55617">
       <global port="16th" name="clock.16th" />
       <global port="8th" name="clock.8th" />
       <global port="half" name="clock.half" />
       <global port="quarter" name="clock.quarter" />
       <global port="whole" name="clock.whole" />
     </node>
-    <node id="kickSeq" pos="220,40" />
-    <node id="kickArp" pos="440,40" />
-    <node id="kick" pos="640,40" />
-    <node id="hatSeq" pos="220,200" />
-    <node id="hatArp" pos="514.2024,183.89073" />
-    <node id="hat" pos="640,200" />
-    <node id="leadArpRewindCommand" pos="367.73,412.13" />
-    <node id="leadArpSnapCommand" pos="309.69,359.57" />
-    <node id="leadArpNudgeCommand" pos="309.69,399.57" />
-    <node id="leadArp" pos="440,360" />
-    <node id="lead" pos="640,360" />
-    <node id="mix" pos="840,200" />
-    <node id="stutterButton" pos="917.8502,676.27075" />
-    <node id="stutterRestartCommand" pos="480.06604,661.4376" />
-    <node id="stutterRestart" pos="407.64542,662.0333" />
-    <node id="stutterSteps" pos="658,654" />
-    <node id="stutterHold" pos="982,608" />
-    <node id="stutter" pos="1205.5326,375.03125" />
-    <node id="stutter2RestartCommand" pos="479.8125,743.93616" />
-    <node id="stutter2Restart" pos="407.162,743.2703" />
-    <node id="stutter2Steps" pos="660.47595,734.55145" />
-    <node id="stutter2Hold" pos="1032.7899,729.02185" />
-    <node id="stutter2" pos="1311.2639,498.75525" />
-    <node id="lengthChance" pos="897.9154,401.76428" />
-    <node id="lengthPick" pos="1008.3543,405.0617" />
-    <node id="reverb" pos="1435.1421,545.21326" />
-    <node id="gain" pos="1708.9191,552.82385" />
-    <node id="0d1b269b" pos="858.43726,487.045" />
-    <node id="79fd9389" pos="1026.1035,523.0307" />
-    <node id="f23e24f6" pos="295.46088,464.26312" />
-    <node id="a59faa47" pos="183.49648,462.07034" />
-    <node id="be2dd569" pos="179.37796,359.1481" />
-    <node id="e5a5fcaa" pos="1573.9757,552.3967" />
-    <node id="abyssClock" pos="495.83997,1391.339" />
-    <node id="melody" pos="718.86896,1425.2019" />
-    <node id="rests" pos="1279.223,1497.293" />
-    <node id="padPoly" pos="1966.0947,1642.9508" />
-    <node id="padPitch" pos="1685.0265,1977.6515" />
-    <node id="padSawLow" pos="1877.6471,1930.6093" />
-    <node id="padSawHigh" pos="1879.3534,2014.0105" />
-    <node id="padOctave" pos="1877.6052,2087.6829" />
-    <node id="padMix" pos="2063.501,2023.9998" />
-    <node id="padEnv" pos="2041.0298,1920.049" />
-    <node id="padAmp" pos="2227.8848,2008.7494" />
-    <node id="padBright" pos="1978,1503" />
-    <node id="padBrightSum" pos="2134.119,1495.2932" />
-    <node id="padFilter" pos="2306.273,1514.51" />
-    <node id="padGain" pos="2464.8198,1545.2699" />
-    <node id="droneSub" pos="176.47397,1962.3522" />
-    <node id="pulseLfo" pos="86,2717" />
-    <node id="pulseDepth" pos="200,2150" />
-    <node id="subPulse" pos="400,2050" />
-    <node id="droneD2" pos="415.05896,2155.8696" />
-    <node id="droneD2Wide" pos="416.56003,2236.3042" />
-    <node id="droneA2" pos="462.3557,2327.79" />
-    <node id="droneD3" pos="435.77563,2409.58" />
-    <node id="droneA3" pos="443.03708,2492.7695" />
-    <node id="droneMid" pos="600,2250" />
-    <node id="droneWander" pos="597.44794,2377.5" />
-    <node id="droneFilter" pos="828.13837,2222.7869" />
-    <node id="gritLowCut" pos="951.73157,2203.9824" />
-    <node id="grit" pos="1171.1556,2226.3896" />
-    <node id="gritHighCut" pos="1269.1987,2209.4622" />
-    <node id="droneBus" pos="1400,2160" />
-    <node id="swellLfo" pos="1300,2436" />
-    <node id="swellDepth" pos="1459.6813,2373.1133" />
-    <node id="droneSwell" pos="1550,2200" />
-    <node id="droneGain" pos="1700,2220" />
-    <node id="airNoise" pos="1964.4174,2380.7573" />
-    <node id="airLow" pos="2099.5747,2359.3372" />
-    <node id="airHigh" pos="2263.399,2350.5103" />
-    <node id="airGust" pos="2437.9521,2453.1326" />
-    <node id="airGain" pos="2507.3027,2328.1409" />
-    <node id="kGrit" pos="-500,2600" />
-    <node id="kPulse" pos="-525.4356,2696.8972" />
-    <node id="kGust" pos="-500,2800" />
-    <node id="gritIn" pos="-250,2600" />
-    <node id="gritWander" pos="-422,2668" />
-    <node id="gritRange" pos="-50,2600" />
-    <node id="pulseIn" pos="-250,2750" />
-    <node id="pulseRate" pos="-50,2750" />
-    <node id="gustIn" pos="-250,2900" />
-    <node id="gustLevel" pos="-50,2900" />
-    <node id="bus" pos="2478.4321,2096.4749" />
-    <node id="room" pos="2711.996,2148.0186" />
-    <node id="mainGain" pos="2851.1357,2140.2754" />
-    <node id="hybridMix" pos="3200,1300" />
-    <node id="master" pos="3400,1300" />
-    <node id="39543f91" pos="716.1492,2327.444" />
-    <node id="0bc807b8" pos="728.1597,2408.4707" />
-    <node id="8e23747a" pos="870.9638,2348.6396" />
-    <node id="21c4e06f" pos="1082.0004,2218.3293" />
+    <node id="kickSeq" pos="1596.7113,-56.387974" />
+    <node id="kickArp" pos="1823.0765,-56.387974" />
+    <node id="kick" pos="1943.3363,-41.689632" />
+    <node id="hatSeq" pos="1570.3408,53.599403" />
+    <node id="hatArp" pos="1825.4426,10.210518" />
+    <node id="hat" pos="1910.3208,48.14348" />
+    <node id="leadArpRewindCommand" pos="1536.9849,285.10233" />
+    <node id="leadArpSnapCommand" pos="1532.9567,174.52968" />
+    <node id="leadArpNudgeCommand" pos="1542.9587,234.53403" />
+    <node id="leadArp" pos="1847.537,151.8346" />
+    <node id="lead" pos="2000.3435,215.41803" />
+    <node id="stutterButton" pos="3142.85,88.27075" />
+    <node id="stutterRestartCommand" pos="2705.066,73.43762" />
+    <node id="stutterRestart" pos="2613.964,43.67639" />
+    <node id="stutterSteps" pos="2883,66" />
+    <node id="stutterHold" pos="3207,20" />
+    <node id="stutter" pos="3399.1277,-148.52573" />
+    <node id="stutter2RestartCommand" pos="2704.8125,155.93616" />
+    <node id="stutter2Restart" pos="2619.3186,155.27032" />
+    <node id="stutter2Steps" pos="2885.476,146.55145" />
+    <node id="stutter2Hold" pos="3257.79,141.02185" />
+    <node id="stutter2" pos="3536.264,-89.24475" />
+    <node id="lengthChance" pos="3122.9155,-186.23572" />
+    <node id="lengthPick" pos="3233.3542,-182.9383" />
+    <node id="reverb" pos="3660.142,-42.786743" />
+    <node id="gain" pos="3933.919,-35.176147">
+      <global port="out" name="gain" />
+    </node>
+    <node id="0d1b269b" pos="3083.4373,-100.95499" />
+    <node id="79fd9389" pos="3251.1035,-64.9693" />
+    <node id="f23e24f6" pos="1371.6954,288.22473" />
+    <node id="a59faa47" pos="1295.7389,292.0333" />
+    <node id="be2dd569" pos="1355.6344,151.10274" />
+    <node id="e5a5fcaa" pos="3798.9756,-35.60327" />
+    <node id="melody" pos="585.0548,501.234" />
+    <node id="rests" pos="1073.1736,574.7132" />
+    <node id="padPoly" pos="1626.2765,599.72107" />
+    <node id="padPitch" pos="1200.6425,836.1802" />
+    <node id="padSawLow" pos="1541.2123,817.4291" />
+    <node id="padSawHigh" pos="1451.5071,892.2869" />
+    <node id="padOctave" pos="1321.6552,920.7416" />
+    <node id="padMix" pos="1723.6827,980.77" />
+    <node id="padEnv" pos="1701.2115,876.8192" />
+    <node id="padAmp" pos="1888.0665,965.51965" />
+    <node id="padBright" pos="1602.4219,707.8264" />
+    <node id="padBrightSum" pos="1718.9816,711.42914" />
+    <node id="padFilter" pos="1861.3198,637.65686" />
+    <node id="dronePitch" pos="786.3141,1452.7261" />
+    <node id="droneSub" pos="1925.2834,1189.6298" />
+    <node id="pulseLfo" pos="1822.7883,1274.856" />
+    <node id="pulseDepth" pos="1948.0581,1287.8711" />
+    <node id="subPulse" pos="2099.9739,1258.4948" />
+    <node id="droneD2" pos="1075.987,1353.0879" />
+    <node id="droneD2Wide" pos="1177.2574,1321.971" />
+    <node id="droneA2" pos="1108.0847,1441.3081" />
+    <node id="droneD3" pos="1093.7015,1523.4861" />
+    <node id="droneA3" pos="1176.0188,1587.1614" />
+    <node id="droneMid" pos="1283.4448,1440.4631" />
+    <node id="droneWander" pos="1303.4095,1607.7427" />
+    <node id="droneFilter" pos="1448.066,1347.4741" />
+    <node id="gritLowCut" pos="1622.1973,1352.5251" />
+    <node id="grit" pos="1898.1707,1399.302" />
+    <node id="gritHighCut" pos="2050.01,1380.9236" />
+    <node id="droneBus" pos="2186.915,1404.5049" />
+    <node id="swellLfo" pos="1983.4448,1626.4631" />
+    <node id="swellDepth" pos="2143.1262,1563.5764" />
+    <node id="droneSwell" pos="2346.8008,1402.3259" />
+    <node id="airNoise" pos="1613.8188,472.8734" />
+    <node id="airLow" pos="1732.7595,418.44495" />
+    <node id="airHigh" pos="1907.4797,410.28333" />
+    <node id="hybridMix" pos="2572.5151,321.38577">
+      <global port="send1" name="mixer.send1" />
+    </node>
+    <node id="master" pos="2767.5095,323.36758" />
+    <node id="39543f91" pos="1410.311,1552.4485" />
+    <node id="9138337b" pos="2439.4897,316.36935" />
+    <node id="d0eb0abf" pos="2314.3179,884.8459" />
+    <node id="c141ab74" pos="2700.21,858.20026" />
+    <node id="28f598b9" pos="1771.1515,1414.3629" />
+    <node id="697aba52" pos="2577.0928,854.42615" />
+    <node id="1c73f872" pos="474.99567,553.0012" />
+    <node id="1ae5ff5a" pos="2647.0457,608.89874" />
+    <node id="66c2f92f" pos="2363.244,724.7041" />
+    <node id="fd86bc5e" pos="2571.068,587.6019" />
+    <node id="f1c5d813" pos="2592.2666,695.1834" />
+    <node id="43856f56" pos="2754.938,490.64026" />
+    <node id="04bb44cd" pos="2143.9412,832.6312" />
+    <node id="0f4a6e1c" pos="2057.066,810.29956" />
+    <node id="04a191fc" pos="2154.7942,923.214" />
+    <node id="829936df" pos="2053.0752,922.9353" />
+    <node id="82fee062" pos="2203.3335,651.1076" />
+    <node id="18488546" pos="2108.3862,591.5209" />
+    <node id="93a0af10" pos="2195.5588,755.3505" />
+    <node id="7984e93e" pos="2103.1538,714.0913" />
+    <node id="f4243710" pos="107.92848,1374.97" />
+    <node id="058f87b0" pos="-197.90143,1471.7935" />
+    <node id="342d7886" pos="-196.32535,1327.5951" />
+    <node id="a9ec9d71" pos="-191.92755,1421.2251" />
+    <node id="9e5ebcab" pos="-363.19086,1474.9158" />
+    <node id="f9184de0" pos="-439.1474,1478.7244" />
+    <node id="293653df" pos="-379.2519,1337.7938" />
   </visuals>
   <links>
     <link from="clock.16th" to="kickSeq.in" />
@@ -205,13 +262,9 @@
     <link from="clock.16th" to="leadArp.in" />
     <link from="kickSeq.out" to="kickArp.in" />
     <link from="kickArp.note" to="kick.note" />
-    <link from="kick.out" to="mix.in0" />
     <link from="hatSeq.out" to="hatArp.in" />
     <link from="hatArp.note" to="hat.note" />
-    <link from="hat.out" to="mix.in1" />
     <link from="leadArp.note" to="lead.note" />
-    <link from="lead.out" to="mix.in2" />
-    <link from="mix.out" to="stutter.in" />
     <link from="clock.16th" to="stutterSteps.in" />
     <link from="clock.16th" to="stutterRestart.in" />
     <link from="stutterRestart.out" to="stutterRestartCommand.in" />
@@ -246,7 +299,6 @@
     <link from="reverb.out" to="e5a5fcaa.in" />
     <link from="e5a5fcaa.out" to="gain.in" />
     <link from="clock.whole" to="e5a5fcaa.tick" />
-    <link from="abyssClock.half" to="melody.in" />
     <link from="melody.note" to="rests.in" />
     <link from="rests.out" to="padPoly.note" />
     <link from="padPoly.send" to="padPitch.in" />
@@ -263,8 +315,12 @@
     <link from="padPoly.out" to="padFilter.in" />
     <link from="padBright.out" to="padBrightSum.in0" />
     <link from="padBrightSum.out" to="padFilter.fmod" />
-    <link from="padFilter.out" to="padGain.in" />
-    <link from="padGain.out" to="bus.in1" />
+    <link from="dronePitch.out" to="droneSub.fm" />
+    <link from="dronePitch.out" to="droneD2.fm" />
+    <link from="dronePitch.out" to="droneD2Wide.fm" />
+    <link from="dronePitch.out" to="droneA2.fm" />
+    <link from="dronePitch.out" to="droneD3.fm" />
+    <link from="dronePitch.out" to="droneA3.fm" />
     <link from="droneSub.out" to="subPulse.a" />
     <link from="pulseLfo.out" to="pulseDepth.in" />
     <link from="pulseDepth.out" to="subPulse.b" />
@@ -276,38 +332,69 @@
     <link from="droneA3.out" to="droneMid.in4" />
     <link from="droneMid.out" to="droneFilter.in" />
     <link from="droneFilter.out" to="gritLowCut.in" />
-    <link from="gritRange.out" to="grit.drive" />
     <link from="grit.out" to="gritHighCut.in" />
     <link from="gritHighCut.out" to="droneBus.in1" />
     <link from="droneBus.out" to="droneSwell.a" />
     <link from="swellLfo.out" to="swellDepth.in" />
     <link from="swellDepth.out" to="droneSwell.b" />
-    <link from="droneSwell.out" to="droneGain.in" />
-    <link from="droneGain.out" to="bus.in0" />
     <link from="airNoise.out" to="airLow.in" />
     <link from="airLow.out" to="airHigh.in" />
-    <link from="airHigh.out" to="airGust.a" />
-    <link from="gustLevel.out" to="airGust.b" />
-    <link from="airGust.out" to="airGain.in" />
-    <link from="airGain.out" to="bus.in2" />
-    <link from="kGrit.out" to="gritIn.in1" />
-    <link from="gritWander.out" to="gritIn.in2" />
-    <link from="gritIn.out" to="gritRange.in" />
-    <link from="kPulse.out" to="pulseIn.in1" />
-    <link from="pulseIn.out" to="pulseRate.in" />
-    <link from="pulseRate.out" to="pulseLfo.freq" />
-    <link from="kGust.out" to="gustIn.in1" />
-    <link from="gustIn.out" to="gustLevel.in" />
-    <link from="bus.out" to="room.in" />
-    <link from="room.out" to="mainGain.in" />
-    <link from="gain.out" to="hybridMix.in0" />
-    <link from="mainGain.out" to="hybridMix.in1" />
-    <link from="hybridMix.out" to="master.in" />
     <link from="droneWander.out" to="39543f91.in" />
     <link from="39543f91.out" to="droneFilter.fmod" />
-    <link from="0bc807b8.out" to="8e23747a.in" />
-    <link from="8e23747a.out" to="gritLowCut.fmod" />
-    <link from="gritLowCut.out" to="21c4e06f.in" />
-    <link from="21c4e06f.out" to="grit.in" />
+    <link from="hybridMix.send1" to="stutter.in" />
+    <link from="gain.out" to="hybridMix.return1" />
+    <link from="hybridMix.out" to="master.in" />
+    <link from="clock.16th" to="d0eb0abf.in" />
+    <link from="droneSwell.out" to="c141ab74.a" />
+    <link from="gritLowCut.out" to="28f598b9.in" />
+    <link from="28f598b9.out" to="grit.in" />
+    <link from="d0eb0abf.gate" to="697aba52.in" />
+    <link from="697aba52.out" to="c141ab74.b" />
+    <link from="clock.whole" to="1c73f872.in" />
+    <link from="1c73f872.out" to="melody.in" />
+    <link from="66c2f92f.gate" to="f1c5d813.in" />
+    <link from="f1c5d813.out" to="fd86bc5e.b" />
+    <link from="clock.16th" to="66c2f92f.in" />
+    <link from="padFilter.out" to="fd86bc5e.a" />
+    <link from="fd86bc5e.out" to="1ae5ff5a.in" />
+    <link from="kick.out" to="9138337b.in0" />
+    <link from="hat.out" to="9138337b.in1" />
+    <link from="lead.out" to="9138337b.in2" />
+    <link from="c141ab74.out" to="9138337b.in4" />
+    <link from="airHigh.out" to="9138337b.in5" />
+    <link from="9138337b.out0" to="hybridMix.in0" />
+    <link from="9138337b.out1" to="hybridMix.in1" />
+    <link from="9138337b.out5" to="hybridMix.in5" />
+    <link from="9138337b.out4" to="hybridMix.in4" />
+    <link from="9138337b.out3" to="hybridMix.in3" />
+    <link from="9138337b.out2" to="hybridMix.in2" />
+    <link from="1ae5ff5a.out" to="43856f56.in" />
+    <link from="43856f56.out" to="9138337b.in3" />
+    <link from="clock.quarter" to="43856f56.tick" />
+    <link from="04bb44cd.out" to="d0eb0abf.in" />
+    <link from="clock.whole" to="0f4a6e1c.in" />
+    <link from="0f4a6e1c.out" to="04bb44cd.in" />
+    <link from="829936df.out" to="04a191fc.in" />
+    <link from="04a191fc.out" to="d0eb0abf.in" />
+    <link from="clock.whole" to="829936df.in" />
+    <link from="18488546.out" to="82fee062.in" />
+    <link from="7984e93e.out" to="93a0af10.in" />
+    <link from="82fee062.out" to="66c2f92f.in" />
+    <link from="93a0af10.out" to="66c2f92f.in" />
+    <link from="clock.whole" to="7984e93e.in" />
+    <link from="clock.whole" to="18488546.in" />
+    <link from="f4243710.note" to="dronePitch.in" />
+    <link from="clock.16th" to="f4243710.in" />
+    <link from="9e5ebcab.out" to="058f87b0.in" />
+    <link from="f9184de0.out" to="9e5ebcab.in" />
+    <link from="293653df.out" to="342d7886.in" />
+    <link from="293653df.out" to="a9ec9d71.in" />
+    <link from="342d7886.out" to="f4243710.in" />
+    <link from="a9ec9d71.out" to="f4243710.in" />
+    <link from="058f87b0.out" to="f4243710.in" />
+    <link from="clock.16th" to="293653df.in" />
+    <link from="clock.16th" to="f9184de0.in" />
+    <link from="clock.whole" to="293653df.in" />
+    <link from="clock.whole" to="f9184de0.in" />
   </links>
 </patch>
