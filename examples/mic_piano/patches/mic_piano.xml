@@ -1,0 +1,28 @@
+<patch>
+  <devices>
+    <mic id="mic" />
+    <button id="hold" />
+    <recorder id="rec" />
+    <keyboard id="keys" />
+    <midi id="midi" />
+    <synth id="voice" attack="0.005" decay="0.3" sustain="0.8" release="0.2" gain="0.6" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="mic" pos="120,120" />
+    <node id="hold" pos="120,260" />
+    <node id="rec" pos="340,190" />
+    <node id="keys" pos="340,360" />
+    <node id="midi" pos="340,480" />
+    <node id="voice" pos="580,320" />
+    <node id="master" pos="800,320" />
+  </visuals>
+  <links>
+    <link from="mic.out" to="rec.in" />
+    <link from="hold.held" to="rec.rec" />
+    <link from="rec.sample" to="voice.sample" />
+    <link from="keys.note" to="voice.note" />
+    <link from="midi.note" to="voice.note" />
+    <link from="voice.out" to="master.in" />
+  </links>
+</patch>
