@@ -6,7 +6,7 @@ from `test/library.xml` and imports a project from its zip.
 The library holds one project, `examples`, so one import gives every example. Its patches hold no sample and no
 instrument: each plays a built-in sine or the microphone.
 
-- `1 sine`: a keyboard plays a sine synth into the output.
+- `1 sine`: a sine oscillator of 440 Hz straight into the output, nothing else.
 - `2 arpeggiator`: a clock steps an arpeggiator over the scale Am into a synth.
 - `3 echo and reverb`: a keyboard plays a plucked synth into an echo, then a reverb.
 - `4 modulation`: a keyboard plays a synth through a band-pass filter whose cutoff a slow oscillator sweeps.
