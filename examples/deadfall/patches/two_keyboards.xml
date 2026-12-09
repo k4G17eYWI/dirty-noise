@@ -9,13 +9,13 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="keys" pos="100,200" />
-    <node id="piano" pos="420,200" />
-    <node id="bassKeys" pos="100,300" />
-    <node id="bass" pos="420,300" />
-    <node id="mix" pos="620,250" />
-    <node id="reverb" pos="800,250" />
-    <node id="master" pos="980,250" />
+    <node id="keys" pos="-440,-50" />
+    <node id="piano" pos="-120,-50" />
+    <node id="bassKeys" pos="-440,50" />
+    <node id="bass" pos="-120,50" />
+    <node id="mix" pos="80,0" />
+    <node id="reverb" pos="260,0" />
+    <node id="master" pos="440,0" />
   </visuals>
   <links>
     <link from="keys.note" to="piano.note" />

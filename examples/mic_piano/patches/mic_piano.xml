@@ -9,13 +9,13 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="mic" pos="120,120" />
-    <node id="hold" pos="120,260" />
-    <node id="rec" pos="340,190" />
-    <node id="keys" pos="340,360" />
-    <node id="midi" pos="340,480" />
-    <node id="voice" pos="580,320" />
-    <node id="master" pos="800,320" />
+    <node id="mic" pos="-340,-180" />
+    <node id="hold" pos="-340,-40" />
+    <node id="rec" pos="-120,-110" />
+    <node id="keys" pos="-120,60" />
+    <node id="midi" pos="-120,180" />
+    <node id="voice" pos="120,20" />
+    <node id="master" pos="340,20" />
   </visuals>
   <links>
     <link from="mic.out" to="rec.in" />

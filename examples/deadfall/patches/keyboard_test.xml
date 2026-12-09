@@ -6,10 +6,10 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="keys" pos="182,197" />
-    <node id="piano" pos="420,200" />
-    <node id="reverb" pos="620,200" />
-    <node id="master" pos="800,200" />
+    <node id="keys" pos="-309,-1" />
+    <node id="piano" pos="-71,2" />
+    <node id="reverb" pos="129,2" />
+    <node id="master" pos="309,2" />
   </visuals>
   <links>
     <link from="keys.note" to="piano.note" />

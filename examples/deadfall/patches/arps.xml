@@ -54,46 +54,46 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="clock" pos="539.6476,-58.417988">
+    <node id="clock" pos="-1242.3524,-285.417988">
       <global port="16th" name="clock.16th" />
       <global port="half" name="clock.half" />
       <global port="out" name="tick" />
     </node>
-    <node id="dChord" pos="595.23596,203.92207" />
-    <node id="walker" pos="649.8125,442.30722">
+    <node id="dChord" pos="-1186.76404,-23.07793" />
+    <node id="walker" pos="-1132.1875,215.30722">
       <global port="chord" name="chord-walker" />
     </node>
-    <node id="rgKick" pos="711.723,135.47241" />
-    <node id="rngKick" pos="907.9051,179.50124" />
-    <node id="dSync" pos="820.4463,239.09918" />
-    <node id="toggle" pos="698.69415,312.8345" />
-    <node id="dLoop" pos="790.562,312.17358" />
-    <node id="orKick" pos="924.20667,241.7273" />
-    <node id="mDrum" pos="899,49" />
-    <node id="arpDrum" pos="1189.7988,34.597755" />
-    <node id="synthKick" pos="1356,63" />
-    <node id="trPad" pos="1102,-118" />
-    <node id="voicerPad" pos="1320,-92" />
-    <node id="synthPad" pos="1492,-17" />
-    <node id="trBass" pos="1415,233" />
-    <node id="voicerBass" pos="1517,233" />
-    <node id="synthBass" pos="1617,229" />
-    <node id="rgRnd" pos="928.4215,502.06613" />
-    <node id="rngRnd" pos="1029.74,500.1942" />
-    <node id="mHits" pos="958.51135,330.48834" />
-    <node id="humHits" pos="1509.5538,557.34717" />
-    <node id="arpHat" pos="1733.2064,571.8761" />
-    <node id="synthHat" pos="1838.0908,566.3058" />
-    <node id="filterHat" pos="2004.3718,531.60333" />
-    <node id="mixer" pos="2084,297" />
-    <node id="wander" pos="2291.415,281.7811" />
-    <node id="echo" pos="2461,315" />
-    <node id="gain" pos="2647,311" />
-    <node id="gWind" pos="1704.586,300.86972" />
-    <node id="gRain" pos="1702.4203,363.69327" />
-    <node id="gRumble" pos="1706.0652,426.00848" />
-    <node id="finalMix" pos="2818,307.00003" />
-    <node id="master" pos="3025,315.00003" />
+    <node id="rgKick" pos="-1070.277,-91.52759" />
+    <node id="rngKick" pos="-874.0949,-47.49876" />
+    <node id="dSync" pos="-961.5537,12.09918" />
+    <node id="toggle" pos="-1083.30585,85.8345" />
+    <node id="dLoop" pos="-991.438,85.17358" />
+    <node id="orKick" pos="-857.79333,14.7273" />
+    <node id="mDrum" pos="-883,-178" />
+    <node id="arpDrum" pos="-592.2012,-192.402245" />
+    <node id="synthKick" pos="-426,-164" />
+    <node id="trPad" pos="-680,-345" />
+    <node id="voicerPad" pos="-462,-319" />
+    <node id="synthPad" pos="-290,-244" />
+    <node id="trBass" pos="-367,6" />
+    <node id="voicerBass" pos="-265,6" />
+    <node id="synthBass" pos="-165,2" />
+    <node id="rgRnd" pos="-853.5785,275.06613" />
+    <node id="rngRnd" pos="-752.26,273.1942" />
+    <node id="mHits" pos="-823.48865,103.48834" />
+    <node id="humHits" pos="-272.4462,330.34717" />
+    <node id="arpHat" pos="-48.7936,344.8761" />
+    <node id="synthHat" pos="56.0908,339.3058" />
+    <node id="filterHat" pos="222.3718,304.60333" />
+    <node id="mixer" pos="302,70" />
+    <node id="wander" pos="509.415,54.7811" />
+    <node id="echo" pos="679,88" />
+    <node id="gain" pos="865,84" />
+    <node id="gWind" pos="-77.414,73.86972" />
+    <node id="gRain" pos="-79.5797,136.69327" />
+    <node id="gRumble" pos="-75.9348,199.00848" />
+    <node id="finalMix" pos="1036,80.00003" />
+    <node id="master" pos="1243,88.00003" />
   </visuals>
   <links>
     <link from="clock.16th" to="dSync.in" />

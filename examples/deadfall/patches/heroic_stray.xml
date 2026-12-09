@@ -34,36 +34,36 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="clock" pos="100,60" />
-    <node id="d16" pos="100,170" />
-    <node id="d8" pos="100,280" />
-    <node id="d4" pos="100,390" />
-    <node id="dhalf" pos="100,500" />
-    <node id="dwhole" pos="100,610" />
-    <node id="prog" pos="125,767" />
-    <node id="dprog" pos="320,170" />
-    <node id="voicerCh" pos="320,280" />
-    <node id="strumSeq" pos="320,500" />
-    <node id="strum" pos="540,60" />
-    <node id="padHum" pos="540,170" />
-    <node id="padVel" pos="540,280" />
-    <node id="synthCh" pos="760,60" />
-    <node id="voicerBass" pos="320,390" />
-    <node id="synthBass" pos="760,170" />
-    <node id="drw" pos="320,610" />
-    <node id="rwN" pos="540,390" />
-    <node id="dprogResetCommand" pos="430,335" />
-    <node id="rwNRewindCommand" pos="540,445" />
-    <node id="arp" pos="540,500" />
-    <node id="stretchGate" pos="540,610" />
-    <node id="stretch" pos="760,280" />
-    <node id="arpHum" pos="760,390" />
-    <node id="arpVel" pos="760,500" />
-    <node id="synthArp" pos="760,610" />
-    <node id="mixer" pos="980,280" />
-    <node id="reverb" pos="1160,280" />
-    <node id="gain" pos="1340,280" />
-    <node id="master" pos="1520,280" />
+    <node id="clock" pos="-710,-354" />
+    <node id="d16" pos="-710,-244" />
+    <node id="d8" pos="-710,-134" />
+    <node id="d4" pos="-710,-24" />
+    <node id="dhalf" pos="-710,86" />
+    <node id="dwhole" pos="-710,196" />
+    <node id="prog" pos="-685,353" />
+    <node id="dprog" pos="-490,-244" />
+    <node id="voicerCh" pos="-490,-134" />
+    <node id="strumSeq" pos="-490,86" />
+    <node id="strum" pos="-270,-354" />
+    <node id="padHum" pos="-270,-244" />
+    <node id="padVel" pos="-270,-134" />
+    <node id="synthCh" pos="-50,-354" />
+    <node id="voicerBass" pos="-490,-24" />
+    <node id="synthBass" pos="-50,-244" />
+    <node id="drw" pos="-490,196" />
+    <node id="rwN" pos="-270,-24" />
+    <node id="dprogResetCommand" pos="-380,-79" />
+    <node id="rwNRewindCommand" pos="-270,31" />
+    <node id="arp" pos="-270,86" />
+    <node id="stretchGate" pos="-270,196" />
+    <node id="stretch" pos="-50,-134" />
+    <node id="arpHum" pos="-50,-24" />
+    <node id="arpVel" pos="-50,86" />
+    <node id="synthArp" pos="-50,196" />
+    <node id="mixer" pos="170,-134" />
+    <node id="reverb" pos="350,-134" />
+    <node id="gain" pos="530,-134" />
+    <node id="master" pos="710,-134" />
   </visuals>
   <links>
     <link from="clock.out" to="d16.in" />

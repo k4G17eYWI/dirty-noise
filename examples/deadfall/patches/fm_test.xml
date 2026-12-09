@@ -14,18 +14,18 @@
     <global-out id="out" />
   </devices>
   <visuals>
-    <node id="clock" pos="-600,0" />
-    <node id="arp" pos="-400,0" />
-    <node id="poly" pos="-200,0" />
-    <node id="pitch" pos="0,-150" />
-    <node id="mod" pos="200,-150" />
-    <node id="modEnv" pos="200,0" />
-    <node id="modAmp" pos="400,-75" />
-    <node id="index" pos="600,-75" />
-    <node id="car" pos="800,-150" />
-    <node id="ampEnv" pos="800,50" />
-    <node id="carAmp" pos="1000,-50" />
-    <node id="out" pos="0,250" />
+    <node id="clock" pos="-800,-50" />
+    <node id="arp" pos="-600,-50" />
+    <node id="poly" pos="-400,-50" />
+    <node id="pitch" pos="-200,-200" />
+    <node id="mod" pos="0,-200" />
+    <node id="modEnv" pos="0,-50" />
+    <node id="modAmp" pos="200,-125" />
+    <node id="index" pos="400,-125" />
+    <node id="car" pos="600,-200" />
+    <node id="ampEnv" pos="600,0" />
+    <node id="carAmp" pos="800,-100" />
+    <node id="out" pos="-200,200" />
   </visuals>
   <links>
     <link from="clock.quarter" to="arp.in" />

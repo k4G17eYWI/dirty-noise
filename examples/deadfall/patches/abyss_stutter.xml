@@ -147,114 +147,114 @@
     <random-gate id="293653df" prob="0.05" />
   </devices>
   <visuals>
-    <node id="clock" pos="617.7892,100.55617">
+    <node id="clock" pos="-1129.2108,-619.44383">
       <global port="16th" name="clock.16th" />
       <global port="8th" name="clock.8th" />
       <global port="half" name="clock.half" />
       <global port="quarter" name="clock.quarter" />
       <global port="whole" name="clock.whole" />
     </node>
-    <node id="kickSeq" pos="1596.7113,-56.387974" />
-    <node id="kickArp" pos="1823.0765,-56.387974" />
-    <node id="kick" pos="1943.3363,-41.689632" />
-    <node id="hatSeq" pos="1570.3408,53.599403" />
-    <node id="hatArp" pos="1825.4426,10.210518" />
-    <node id="hat" pos="1910.3208,48.14348" />
-    <node id="leadArpRewindCommand" pos="1536.9849,285.10233" />
-    <node id="leadArpSnapCommand" pos="1532.9567,174.52968" />
-    <node id="leadArpNudgeCommand" pos="1542.9587,234.53403" />
-    <node id="leadArp" pos="1847.537,151.8346" />
-    <node id="lead" pos="2000.3435,215.41803" />
-    <node id="stutterButton" pos="3142.85,88.27075" />
-    <node id="stutterRestartCommand" pos="2705.066,73.43762" />
-    <node id="stutterRestart" pos="2613.964,43.67639" />
-    <node id="stutterSteps" pos="2883,66" />
-    <node id="stutterHold" pos="3207,20" />
-    <node id="stutter" pos="3399.1277,-148.52573" />
-    <node id="stutter2RestartCommand" pos="2704.8125,155.93616" />
-    <node id="stutter2Restart" pos="2619.3186,155.27032" />
-    <node id="stutter2Steps" pos="2885.476,146.55145" />
-    <node id="stutter2Hold" pos="3257.79,141.02185" />
-    <node id="stutter2" pos="3536.264,-89.24475" />
-    <node id="lengthChance" pos="3122.9155,-186.23572" />
-    <node id="lengthPick" pos="3233.3542,-182.9383" />
-    <node id="reverb" pos="3660.142,-42.786743" />
-    <node id="gain" pos="3933.919,-35.176147">
+    <node id="kickSeq" pos="-150.2887,-776.387974" />
+    <node id="kickArp" pos="76.0765,-776.387974" />
+    <node id="kick" pos="196.3363,-761.689632" />
+    <node id="hatSeq" pos="-176.6592,-666.400597" />
+    <node id="hatArp" pos="78.4426,-709.789482" />
+    <node id="hat" pos="163.3208,-671.85652" />
+    <node id="leadArpRewindCommand" pos="-210.0151,-434.89767" />
+    <node id="leadArpSnapCommand" pos="-214.0433,-545.47032" />
+    <node id="leadArpNudgeCommand" pos="-204.0413,-485.46597" />
+    <node id="leadArp" pos="100.537,-568.1654" />
+    <node id="lead" pos="253.3435,-504.58197" />
+    <node id="stutterButton" pos="1395.85,-631.72925" />
+    <node id="stutterRestartCommand" pos="958.066,-646.56238" />
+    <node id="stutterRestart" pos="866.964,-676.32361" />
+    <node id="stutterSteps" pos="1136,-654" />
+    <node id="stutterHold" pos="1460,-700" />
+    <node id="stutter" pos="1652.1277,-868.52573" />
+    <node id="stutter2RestartCommand" pos="957.8125,-564.06384" />
+    <node id="stutter2Restart" pos="872.3186,-564.72968" />
+    <node id="stutter2Steps" pos="1138.476,-573.44855" />
+    <node id="stutter2Hold" pos="1510.79,-578.97815" />
+    <node id="stutter2" pos="1789.264,-809.24475" />
+    <node id="lengthChance" pos="1375.9155,-906.23572" />
+    <node id="lengthPick" pos="1486.3542,-902.9383" />
+    <node id="reverb" pos="1913.142,-762.786743" />
+    <node id="gain" pos="2186.919,-755.176147">
       <global port="out" name="gain" />
     </node>
-    <node id="0d1b269b" pos="3083.4373,-100.95499" />
-    <node id="79fd9389" pos="3251.1035,-64.9693" />
-    <node id="f23e24f6" pos="1371.6954,288.22473" />
-    <node id="a59faa47" pos="1295.7389,292.0333" />
-    <node id="be2dd569" pos="1355.6344,151.10274" />
-    <node id="e5a5fcaa" pos="3798.9756,-35.60327" />
-    <node id="melody" pos="585.0548,501.234" />
-    <node id="rests" pos="1073.1736,574.7132" />
-    <node id="padPoly" pos="1626.2765,599.72107" />
-    <node id="padPitch" pos="1200.6425,836.1802" />
-    <node id="padSawLow" pos="1541.2123,817.4291" />
-    <node id="padSawHigh" pos="1451.5071,892.2869" />
-    <node id="padOctave" pos="1321.6552,920.7416" />
-    <node id="padMix" pos="1723.6827,980.77" />
-    <node id="padEnv" pos="1701.2115,876.8192" />
-    <node id="padAmp" pos="1888.0665,965.51965" />
-    <node id="padBright" pos="1602.4219,707.8264" />
-    <node id="padBrightSum" pos="1718.9816,711.42914" />
-    <node id="padFilter" pos="1861.3198,637.65686" />
-    <node id="dronePitch" pos="786.3141,1452.7261" />
-    <node id="droneSub" pos="1925.2834,1189.6298" />
-    <node id="pulseLfo" pos="1822.7883,1274.856" />
-    <node id="pulseDepth" pos="1948.0581,1287.8711" />
-    <node id="subPulse" pos="2099.9739,1258.4948" />
-    <node id="droneD2" pos="1075.987,1353.0879" />
-    <node id="droneD2Wide" pos="1177.2574,1321.971" />
-    <node id="droneA2" pos="1108.0847,1441.3081" />
-    <node id="droneD3" pos="1093.7015,1523.4861" />
-    <node id="droneA3" pos="1176.0188,1587.1614" />
-    <node id="droneMid" pos="1283.4448,1440.4631" />
-    <node id="droneWander" pos="1303.4095,1607.7427" />
-    <node id="droneFilter" pos="1448.066,1347.4741" />
-    <node id="gritLowCut" pos="1622.1973,1352.5251" />
-    <node id="grit" pos="1898.1707,1399.302" />
-    <node id="gritHighCut" pos="2050.01,1380.9236" />
-    <node id="droneBus" pos="2186.915,1404.5049" />
-    <node id="swellLfo" pos="1983.4448,1626.4631" />
-    <node id="swellDepth" pos="2143.1262,1563.5764" />
-    <node id="droneSwell" pos="2346.8008,1402.3259" />
-    <node id="airNoise" pos="1613.8188,472.8734" />
-    <node id="airLow" pos="1732.7595,418.44495" />
-    <node id="airHigh" pos="1907.4797,410.28333" />
-    <node id="hybridMix" pos="2572.5151,321.38577">
+    <node id="0d1b269b" pos="1336.4373,-820.95499" />
+    <node id="79fd9389" pos="1504.1035,-784.9693" />
+    <node id="f23e24f6" pos="-375.3046,-431.77527" />
+    <node id="a59faa47" pos="-451.2611,-427.9667" />
+    <node id="be2dd569" pos="-391.3656,-568.89726" />
+    <node id="e5a5fcaa" pos="2051.9756,-755.60327" />
+    <node id="melody" pos="-1161.9452,-218.766" />
+    <node id="rests" pos="-673.8264,-145.2868" />
+    <node id="padPoly" pos="-120.7235,-120.27893" />
+    <node id="padPitch" pos="-546.3575,116.1802" />
+    <node id="padSawLow" pos="-205.7877,97.4291" />
+    <node id="padSawHigh" pos="-295.4929,172.2869" />
+    <node id="padOctave" pos="-425.3448,200.7416" />
+    <node id="padMix" pos="-23.3173,260.77" />
+    <node id="padEnv" pos="-45.7885,156.8192" />
+    <node id="padAmp" pos="141.0665,245.51965" />
+    <node id="padBright" pos="-144.5781,-12.1736" />
+    <node id="padBrightSum" pos="-28.0184,-8.57086" />
+    <node id="padFilter" pos="114.3198,-82.34314" />
+    <node id="dronePitch" pos="-960.6859,732.7261" />
+    <node id="droneSub" pos="178.2834,469.6298" />
+    <node id="pulseLfo" pos="75.7883,554.856" />
+    <node id="pulseDepth" pos="201.0581,567.8711" />
+    <node id="subPulse" pos="352.9739,538.4948" />
+    <node id="droneD2" pos="-671.013,633.0879" />
+    <node id="droneD2Wide" pos="-569.7426,601.971" />
+    <node id="droneA2" pos="-638.9153,721.3081" />
+    <node id="droneD3" pos="-653.2985,803.4861" />
+    <node id="droneA3" pos="-570.9812,867.1614" />
+    <node id="droneMid" pos="-463.5552,720.4631" />
+    <node id="droneWander" pos="-443.5905,887.7427" />
+    <node id="droneFilter" pos="-298.934,627.4741" />
+    <node id="gritLowCut" pos="-124.8027,632.5251" />
+    <node id="grit" pos="151.1707,679.302" />
+    <node id="gritHighCut" pos="303.01,660.9236" />
+    <node id="droneBus" pos="439.915,684.5049" />
+    <node id="swellLfo" pos="236.4448,906.4631" />
+    <node id="swellDepth" pos="396.1262,843.5764" />
+    <node id="droneSwell" pos="599.8008,682.3259" />
+    <node id="airNoise" pos="-133.1812,-247.1266" />
+    <node id="airLow" pos="-14.2405,-301.55505" />
+    <node id="airHigh" pos="160.4797,-309.71667" />
+    <node id="hybridMix" pos="825.5151,-398.61423">
       <global port="send1" name="mixer.send1" />
     </node>
-    <node id="master" pos="2767.5095,323.36758" />
-    <node id="39543f91" pos="1410.311,1552.4485" />
-    <node id="9138337b" pos="2439.4897,316.36935" />
-    <node id="d0eb0abf" pos="2314.3179,884.8459" />
-    <node id="c141ab74" pos="2700.21,858.20026" />
-    <node id="28f598b9" pos="1771.1515,1414.3629" />
-    <node id="697aba52" pos="2577.0928,854.42615" />
-    <node id="1c73f872" pos="474.99567,553.0012" />
-    <node id="1ae5ff5a" pos="2647.0457,608.89874" />
-    <node id="66c2f92f" pos="2363.244,724.7041" />
-    <node id="fd86bc5e" pos="2571.068,587.6019" />
-    <node id="f1c5d813" pos="2592.2666,695.1834" />
-    <node id="43856f56" pos="2754.938,490.64026" />
-    <node id="04bb44cd" pos="2143.9412,832.6312" />
-    <node id="0f4a6e1c" pos="2057.066,810.29956" />
-    <node id="04a191fc" pos="2154.7942,923.214" />
-    <node id="829936df" pos="2053.0752,922.9353" />
-    <node id="82fee062" pos="2203.3335,651.1076" />
-    <node id="18488546" pos="2108.3862,591.5209" />
-    <node id="93a0af10" pos="2195.5588,755.3505" />
-    <node id="7984e93e" pos="2103.1538,714.0913" />
-    <node id="f4243710" pos="107.92848,1374.97" />
-    <node id="058f87b0" pos="-197.90143,1471.7935" />
-    <node id="342d7886" pos="-196.32535,1327.5951" />
-    <node id="a9ec9d71" pos="-191.92755,1421.2251" />
-    <node id="9e5ebcab" pos="-363.19086,1474.9158" />
-    <node id="f9184de0" pos="-439.1474,1478.7244" />
-    <node id="293653df" pos="-379.2519,1337.7938" />
+    <node id="master" pos="1020.5095,-396.63242" />
+    <node id="39543f91" pos="-336.689,832.4485" />
+    <node id="9138337b" pos="692.4897,-403.63065" />
+    <node id="d0eb0abf" pos="567.3179,164.8459" />
+    <node id="c141ab74" pos="953.21,138.20026" />
+    <node id="28f598b9" pos="24.1515,694.3629" />
+    <node id="697aba52" pos="830.0928,134.42615" />
+    <node id="1c73f872" pos="-1272.00433,-166.9988" />
+    <node id="1ae5ff5a" pos="900.0457,-111.10126" />
+    <node id="66c2f92f" pos="616.244,4.7041" />
+    <node id="fd86bc5e" pos="824.068,-132.3981" />
+    <node id="f1c5d813" pos="845.2666,-24.8166" />
+    <node id="43856f56" pos="1007.938,-229.35974" />
+    <node id="04bb44cd" pos="396.9412,112.6312" />
+    <node id="0f4a6e1c" pos="310.066,90.29956" />
+    <node id="04a191fc" pos="407.7942,203.214" />
+    <node id="829936df" pos="306.0752,202.9353" />
+    <node id="82fee062" pos="456.3335,-68.8924" />
+    <node id="18488546" pos="361.3862,-128.4791" />
+    <node id="93a0af10" pos="448.5588,35.3505" />
+    <node id="7984e93e" pos="356.1538,-5.9087" />
+    <node id="f4243710" pos="-1639.07152,654.97" />
+    <node id="058f87b0" pos="-1944.90143,751.7935" />
+    <node id="342d7886" pos="-1943.32535,607.5951" />
+    <node id="a9ec9d71" pos="-1938.92755,701.2251" />
+    <node id="9e5ebcab" pos="-2110.19086,754.9158" />
+    <node id="f9184de0" pos="-2186.1474,758.7244" />
+    <node id="293653df" pos="-2126.2519,617.7938" />
   </visuals>
   <links>
     <link from="clock.16th" to="kickSeq.in" />

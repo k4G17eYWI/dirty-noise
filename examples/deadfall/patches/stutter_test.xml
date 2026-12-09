@@ -41,47 +41,47 @@
     <echo id="e5a5fcaa" feedback="0.65000004" time="0.6" />
   </devices>
   <visuals>
-    <node id="clock" pos="-59.326153,639.453">
+    <node id="clock" pos="-927.326153,149.453">
       <global port="16th" name="clock.16th" />
       <global port="8th" name="clock.8th" />
       <global port="half" name="clock.half" />
       <global port="quarter" name="clock.quarter" />
       <global port="whole" name="clock.whole" />
     </node>
-    <node id="kickSeq" pos="220,40" />
-    <node id="kickArp" pos="440,40" />
-    <node id="kick" pos="640,40" />
-    <node id="hatSeq" pos="220,200" />
-    <node id="hatArp" pos="440,200" />
-    <node id="hat" pos="640,200" />
-    <node id="leadArpRewindCommand" pos="367.73,412.13" />
-    <node id="leadArpSnapCommand" pos="309.69,359.57" />
-    <node id="leadArpNudgeCommand" pos="309.69,399.57" />
-    <node id="leadArp" pos="440,360" />
-    <node id="lead" pos="640,360" />
-    <node id="mix" pos="840,200" />
-    <node id="stutterButton" pos="917.8502,746.4229" />
-    <node id="stutterRestart" pos="400,780" />
-    <node id="stutterRestartCommand" pos="530,780" />
-    <node id="stutterSteps" pos="658,654" />
-    <node id="stutterHold" pos="982,608" />
-    <node id="stutter" pos="1205.5326,375.03125" />
-    <node id="stutter2Restart" pos="400,940" />
-    <node id="stutter2RestartCommand" pos="530,940" />
-    <node id="stutter2Steps" pos="658,860" />
-    <node id="stutter2Hold" pos="1032.7899,729.02185" />
-    <node id="stutter2" pos="1240,556" />
-    <node id="lengthChance" pos="897.9154,401.76428" />
-    <node id="lengthPick" pos="1008.3543,405.0617" />
-    <node id="reverb" pos="1435.1421,545.21326" />
-    <node id="gain" pos="1669.9465,531.97815" />
-    <node id="master" pos="1795.7227,519.7179" />
-    <node id="0d1b269b" pos="858.43726,487.045" />
-    <node id="79fd9389" pos="1026.1035,523.0307" />
-    <node id="f23e24f6" pos="295.46088,464.26312" />
-    <node id="a59faa47" pos="183.49648,462.07034" />
-    <node id="be2dd569" pos="179.37796,359.1481" />
-    <node id="e5a5fcaa" pos="1554.0364,620.3719" />
+    <node id="kickSeq" pos="-648,-450" />
+    <node id="kickArp" pos="-428,-450" />
+    <node id="kick" pos="-228,-450" />
+    <node id="hatSeq" pos="-648,-290" />
+    <node id="hatArp" pos="-428,-290" />
+    <node id="hat" pos="-228,-290" />
+    <node id="leadArpRewindCommand" pos="-500.27,-77.87" />
+    <node id="leadArpSnapCommand" pos="-558.31,-130.43" />
+    <node id="leadArpNudgeCommand" pos="-558.31,-90.43" />
+    <node id="leadArp" pos="-428,-130" />
+    <node id="lead" pos="-228,-130" />
+    <node id="mix" pos="-28,-290" />
+    <node id="stutterButton" pos="49.8502,256.4229" />
+    <node id="stutterRestart" pos="-468,290" />
+    <node id="stutterRestartCommand" pos="-338,290" />
+    <node id="stutterSteps" pos="-210,164" />
+    <node id="stutterHold" pos="114,118" />
+    <node id="stutter" pos="337.5326,-114.96875" />
+    <node id="stutter2Restart" pos="-468,450" />
+    <node id="stutter2RestartCommand" pos="-338,450" />
+    <node id="stutter2Steps" pos="-210,370" />
+    <node id="stutter2Hold" pos="164.7899,239.02185" />
+    <node id="stutter2" pos="372,66" />
+    <node id="lengthChance" pos="29.9154,-88.23572" />
+    <node id="lengthPick" pos="140.3543,-84.9383" />
+    <node id="reverb" pos="567.1421,55.21326" />
+    <node id="gain" pos="801.9465,41.97815" />
+    <node id="master" pos="927.7227,29.7179" />
+    <node id="0d1b269b" pos="-9.56274,-2.955" />
+    <node id="79fd9389" pos="158.1035,33.0307" />
+    <node id="f23e24f6" pos="-572.53912,-25.73688" />
+    <node id="a59faa47" pos="-684.50352,-27.92966" />
+    <node id="be2dd569" pos="-688.62204,-130.8519" />
+    <node id="e5a5fcaa" pos="686.0364,130.3719" />
   </visuals>
   <links>
     <link from="clock.16th" to="kickSeq.in" />

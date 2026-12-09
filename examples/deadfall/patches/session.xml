@@ -29,27 +29,27 @@
     <granular id="wind" grains="9" min="5" max="8" gain="0.45" seed="1" file="instruments/ambience/wind.ogg" />
   </devices>
   <visuals>
-    <node id="bank" pos="522,176" />
-    <node id="wander" pos="733,176" />
-    <node id="beat" pos="-140,741" />
-    <node id="kickseq" pos="288.25,648" />
-    <node id="kick" pos="526,660" />
-    <node id="kicksynth" pos="640,660" />
-    <node id="snareseq" pos="285,770" />
-    <node id="snare" pos="526,769" />
-    <node id="snaresynth" pos="640,770" />
-    <node id="hatseq" pos="280,880" />
-    <node id="hat" pos="522,875" />
-    <node id="hatsynth" pos="640,880" />
-    <node id="finalmix" pos="993.5759,563.1518" />
-    <node id="out" pos="1413,630" />
-    <node id="c7c2334b" pos="139,597" />
-    <node id="e8e80b0e" pos="191,746" />
-    <node id="master" pos="1194.5206,533.8864" />
-    <node id="rumble" pos="124,344" />
-    <node id="rain" pos="124,257" />
-    <node id="windyrain" pos="122,172" />
-    <node id="wind" pos="128,90" />
+    <node id="bank" pos="-114,-309" />
+    <node id="wander" pos="97,-309" />
+    <node id="beat" pos="-776,256" />
+    <node id="kickseq" pos="-347.75,163" />
+    <node id="kick" pos="-110,175" />
+    <node id="kicksynth" pos="4,175" />
+    <node id="snareseq" pos="-351,285" />
+    <node id="snare" pos="-110,284" />
+    <node id="snaresynth" pos="4,285" />
+    <node id="hatseq" pos="-356,395" />
+    <node id="hat" pos="-114,390" />
+    <node id="hatsynth" pos="4,395" />
+    <node id="finalmix" pos="357.5759,78.1518" />
+    <node id="out" pos="777,145" />
+    <node id="c7c2334b" pos="-497,112" />
+    <node id="e8e80b0e" pos="-445,261" />
+    <node id="master" pos="558.5206,48.8864" />
+    <node id="rumble" pos="-512,-141" />
+    <node id="rain" pos="-512,-228" />
+    <node id="windyrain" pos="-514,-313" />
+    <node id="wind" pos="-508,-395" />
   </visuals>
   <links>
     <link from="bank.out0" to="wander.in0" />

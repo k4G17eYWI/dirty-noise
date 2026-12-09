@@ -4,8 +4,8 @@
     <sine id="13392573" freq="154.21725" />
   </devices>
   <visuals>
-    <node id="574cd99f" pos="620.5,423.5" />
-    <node id="13392573" pos="450.6779,525.8794" />
+    <node id="574cd99f" pos="84.5,-51.5" />
+    <node id="13392573" pos="-85.3221,50.8794" />
   </visuals>
   <links>
     <link from="13392573.out" to="574cd99f.in" />

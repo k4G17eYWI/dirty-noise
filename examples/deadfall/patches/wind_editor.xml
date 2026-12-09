@@ -10,14 +10,14 @@
     <global-out id="out" />
   </devices>
   <visuals>
-    <node id="wind" pos="120,80" />
-    <node id="windyrain" pos="120,200" />
-    <node id="rain" pos="120,320" />
-    <node id="rumble" pos="120,440" />
-    <node id="bank" pos="539,171" />
-    <node id="wander" pos="726,154" />
-    <node id="master" pos="926,179" />
-    <node id="out" pos="1138,206" />
+    <node id="wind" pos="-509,-180" />
+    <node id="windyrain" pos="-509,-60" />
+    <node id="rain" pos="-509,60" />
+    <node id="rumble" pos="-509,180" />
+    <node id="bank" pos="-90,-89" />
+    <node id="wander" pos="97,-106" />
+    <node id="master" pos="297,-81" />
+    <node id="out" pos="509,-54" />
   </visuals>
   <links>
     <link from="wind.out" to="bank.in0" />

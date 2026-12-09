@@ -61,71 +61,71 @@
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="clock" pos="109.4816,-66.79167">
+    <node id="clock" pos="-1631.5184,-882.79167">
       <global port="8th" name="clock.8th" />
       <global port="half" name="clock.half" />
       <global port="whole" name="clock.whole" />
     </node>
-    <node id="dBar" pos="520,100" />
-    <node id="dChord" pos="720,100" />
-    <node id="walker" pos="852.37744,-255.01155">
+    <node id="dBar" pos="-1221,-716" />
+    <node id="dChord" pos="-1021,-716" />
+    <node id="walker" pos="-888.62256,-1071.01155">
       <global port="chord" name="chord-walker" />
     </node>
-    <node id="voicerPad" pos="1485.4529,553.63586" />
-    <node id="synthPad" pos="1651.8167,559.09045" />
-    <node id="filterPad" pos="1931.8167,599.09045" />
-    <node id="kForce" pos="844.2665,200.90181" />
-    <node id="kGrav" pos="863.9512,276.03317" />
-    <node id="kRest" pos="996.33295,360.93167" />
-    <node id="kOpen" pos="858.6249,395.0864" />
-    <node id="kBurst1" pos="916.39264,60.14337" />
-    <node id="kBurst2" pos="830.89343,588.317" />
-    <node id="rgDrip" pos="886.08405,743.1806" />
-    <node id="scatter1" pos="1140.923,-46.307495" />
-    <node id="dBarNudgeCommand" pos="904.67,257.92" />
-    <node id="dChordSnapCommand" pos="991.55,147.83" />
-    <node id="arpIce" pos="1263.1045,195.65005" />
-    <node id="synthBell" pos="1422.032,282.84787" />
-    <node id="filterIce" pos="2513.5376,846.15375" />
-    <node id="scatter2" pos="1006.6473,636.8013" />
-    <node id="arpIce2" pos="1315.5806,636.04395" />
-    <node id="synthBellLow" pos="1508.1804,772.72736" />
-    <node id="noiseWind" pos="1919.9756,947.9981" />
-    <node id="noiseGust" pos="1729.2416,1056.0919" />
-    <node id="pitchCv" pos="1711.9684,964.0008" />
-    <node id="mixWind" pos="1849.9697,1017.99963" />
-    <node id="filterWind" pos="2015.6128,972.9994" />
-    <node id="gainWind" pos="2131.072,993.4548" />
-    <node id="noiseWh" pos="2026.9993,1886.9998" />
-    <node id="perlinA" pos="1888.9584,1552.2435" />
-    <node id="perlinB" pos="2088.9995,1584.9999" />
-    <node id="filterWf1" pos="2246.999,1409.9999" />
-    <node id="filterWf2" pos="2222.9993,1541.9999" />
-    <node id="filterWf3" pos="2237.9993,1730.9998" />
-    <node id="mixVowels" pos="2411.999,1496.9999" />
-    <node id="filterAir" pos="2532.9988,1716.9999" />
-    <node id="mixWhBody" pos="2712.999,1604" />
-    <node id="perlinBreath" pos="2688.999,1769.9999" />
-    <node id="lerpBreath" pos="2796.999,1689.9999" />
-    <node id="mulWh" pos="2893.9985,1619" />
-    <node id="reverbWh" pos="2246.7627,1159.758" />
-    <node id="gainWhisper" pos="2385.999,1107.0002" />
-    <node id="dVbeat" pos="424.27283,1297.9093" />
-    <node id="rgVtrig" pos="526.36346,1282.7275" />
-    <node id="noteVn" pos="629.09076,1283.6365" />
-    <node id="pitchRand" pos="711.9999,1278.0002" />
-    <node id="split" pos="834.99994,1259.0002" />
-    <node id="humVoices" pos="965.9996,1248.0004" />
-    <node id="velVoices" pos="1061.9998,1248.0002" />
-    <node id="synthVoices" pos="1242.9998,1222.0004" />
-    <node id="filterVres1" pos="1556.9996,1255.0004" />
-    <node id="filterVres2" pos="1585.9994,1341.0004" />
-    <node id="mixVoicesFx" pos="1691.9993,1125.0005" />
-    <node id="mixBank" pos="2677.0513,1007.0005" />
-    <node id="wander" pos="2843.9617,1004.0005" />
-    <node id="reverbMain" pos="3049.9985,1035.0005" />
-    <node id="gainMain" pos="3242.9988,1030.0005" />
-    <node id="master" pos="3371.9985,1033.0005" />
+    <node id="voicerPad" pos="-255.5471,-262.36414" />
+    <node id="synthPad" pos="-89.1833,-256.90955" />
+    <node id="filterPad" pos="190.8167,-216.90955" />
+    <node id="kForce" pos="-896.7335,-615.09819" />
+    <node id="kGrav" pos="-877.0488,-539.96683" />
+    <node id="kRest" pos="-744.66705,-455.06833" />
+    <node id="kOpen" pos="-882.3751,-420.9136" />
+    <node id="kBurst1" pos="-824.60736,-755.85663" />
+    <node id="kBurst2" pos="-910.10657,-227.683" />
+    <node id="rgDrip" pos="-854.91595,-72.8194" />
+    <node id="scatter1" pos="-600.077,-862.307495" />
+    <node id="dBarNudgeCommand" pos="-836.33,-558.08" />
+    <node id="dChordSnapCommand" pos="-749.45,-668.17" />
+    <node id="arpIce" pos="-477.8955,-620.34995" />
+    <node id="synthBell" pos="-318.968,-533.15213" />
+    <node id="filterIce" pos="772.5376,30.15375" />
+    <node id="scatter2" pos="-734.3527,-179.1987" />
+    <node id="arpIce2" pos="-425.4194,-179.95605" />
+    <node id="synthBellLow" pos="-232.8196,-43.27264" />
+    <node id="noiseWind" pos="178.9756,131.9981" />
+    <node id="noiseGust" pos="-11.7584,240.0919" />
+    <node id="pitchCv" pos="-29.0316,148.0008" />
+    <node id="mixWind" pos="108.9697,201.99963" />
+    <node id="filterWind" pos="274.6128,156.9994" />
+    <node id="gainWind" pos="390.072,177.4548" />
+    <node id="noiseWh" pos="285.9993,1070.9998" />
+    <node id="perlinA" pos="147.9584,736.2435" />
+    <node id="perlinB" pos="347.9995,768.9999" />
+    <node id="filterWf1" pos="505.999,593.9999" />
+    <node id="filterWf2" pos="481.9993,725.9999" />
+    <node id="filterWf3" pos="496.9993,914.9998" />
+    <node id="mixVowels" pos="670.999,680.9999" />
+    <node id="filterAir" pos="791.9988,900.9999" />
+    <node id="mixWhBody" pos="971.999,788" />
+    <node id="perlinBreath" pos="947.999,953.9999" />
+    <node id="lerpBreath" pos="1055.999,873.9999" />
+    <node id="mulWh" pos="1152.9985,803" />
+    <node id="reverbWh" pos="505.7627,343.758" />
+    <node id="gainWhisper" pos="644.999,291.0002" />
+    <node id="dVbeat" pos="-1316.72717,481.9093" />
+    <node id="rgVtrig" pos="-1214.63654,466.7275" />
+    <node id="noteVn" pos="-1111.90924,467.6365" />
+    <node id="pitchRand" pos="-1029.0001,462.0002" />
+    <node id="split" pos="-906.00006,443.0002" />
+    <node id="humVoices" pos="-775.0004,432.0004" />
+    <node id="velVoices" pos="-679.0002,432.0002" />
+    <node id="synthVoices" pos="-498.0002,406.0004" />
+    <node id="filterVres1" pos="-184.0004,439.0004" />
+    <node id="filterVres2" pos="-155.0006,525.0004" />
+    <node id="mixVoicesFx" pos="-49.0007,309.0005" />
+    <node id="mixBank" pos="936.0513,191.0005" />
+    <node id="wander" pos="1102.9617,188.0005" />
+    <node id="reverbMain" pos="1308.9985,219.0005" />
+    <node id="gainMain" pos="1501.9988,214.0005" />
+    <node id="master" pos="1630.9985,217.0005" />
   </visuals>
   <links>
     <link from="clock.8th" to="dBar.in" />

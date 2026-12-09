@@ -13,19 +13,19 @@
     <transpose id="dd7ff84f" />
   </devices>
   <visuals>
-    <node id="clock" pos="-213.9999,111.00003" />
-    <node id="p2" pos="92.144,54.928047" />
-    <node id="voicerPad" pos="470.61902,106.895386" />
-    <node id="piano" pos="860,110" />
-    <node id="voicerBass" pos="660,270">
+    <node id="clock" pos="-906.9999,-50.99997" />
+    <node id="p2" pos="-600.856,-107.071953" />
+    <node id="voicerPad" pos="-222.38098,-55.104614" />
+    <node id="piano" pos="167,-52" />
+    <node id="voicerBass" pos="-33,108">
       <global port="note" name="voicer" />
     </node>
-    <node id="bass" pos="860,270" />
-    <node id="mixer" pos="1060,180" />
-    <node id="reverb" pos="1240,180" />
-    <node id="gain" pos="1420,180" />
-    <node id="master" pos="1600,180" />
-    <node id="dd7ff84f" pos="762.59985,197.77623" />
+    <node id="bass" pos="167,108" />
+    <node id="mixer" pos="367,18" />
+    <node id="reverb" pos="547,18" />
+    <node id="gain" pos="727,18" />
+    <node id="master" pos="907,18" />
+    <node id="dd7ff84f" pos="69.59985,35.77623" />
   </visuals>
   <links>
     <link from="clock.quarter" to="p2.tick" />
