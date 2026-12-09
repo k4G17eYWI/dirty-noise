@@ -9,7 +9,7 @@ instrument: each plays a built-in sine or the microphone.
 - `1 sine`: a sine oscillator of 440 Hz straight into the output, nothing else.
 - `2 arpeggiator`: a clock steps an arpeggiator over the scale Am into a synth.
 - `3 echo and reverb`: a keyboard plays a plucked synth into an echo, then a reverb.
-- `4 modulation`: a keyboard plays a synth through a band-pass filter whose cutoff a slow oscillator sweeps.
+- `4 modulation`: a slow oscillator (0.5 Hz) moves the pitch of a sine of 440 Hz an octave up and down, into the output.
 - `5 mic piano`: a button records the microphone, and a keyboard plays the take.
 
 The names start with a number so that the patches screen, which sorts by name, lists them in this order. The middle of

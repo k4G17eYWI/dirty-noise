@@ -1,22 +1,16 @@
 <patch format="1">
   <devices>
-    <keyboard id="keys" low="C3" octaves="2" />
-    <synth id="synth" source="sine" voices="8" attack="0.02" decay="0.2" sustain="0.8" release="0.4" gain="0.15" />
-    <osc id="lfo" freq="0.25" wave="sine" />
-    <filter id="filter" mode="bandpass" freq="300" q="2" depth="1.5" />
+    <osc id="lfo" freq="0.5" wave="sine" />
+    <osc id="sine" freq="440" wave="sine" />
     <global-out id="master" />
   </devices>
   <visuals>
-    <node id="keys" pos="-208,56" />
-    <node id="synth" pos="-60,60" />
-    <node id="lfo" pos="-60,-60" />
-    <node id="filter" pos="68,10" />
-    <node id="master" pos="208,60" />
+    <node id="lfo" pos="-148,0" />
+    <node id="sine" pos="0,0" />
+    <node id="master" pos="148,0" />
   </visuals>
   <links>
-    <link from="keys.note" to="synth.note" />
-    <link from="synth.out" to="filter.in" />
-    <link from="lfo.out" to="filter.fmod" />
-    <link from="filter.out" to="master.in" />
+    <link from="lfo.out" to="sine.fm" />
+    <link from="sine.out" to="master.in" />
   </links>
 </patch>
