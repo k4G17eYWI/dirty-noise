@@ -1,0 +1,19 @@
+<patch format="1">
+  <devices>
+    <clock id="clock" bpm="110" />
+    <arpeggiator id="arp" pattern="1 3 5 8 5 3" range="8" scale="Am" octave="3" />
+    <synth id="synth" source="sine" voices="8" attack="0.005" decay="0.35" sustain="0" release="0.1" gain="0.35" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="clock" pos="-192,-24" />
+    <node id="arp" pos="-94,-10" />
+    <node id="synth" pos="43,24" />
+    <node id="master" pos="191,24" />
+  </visuals>
+  <links>
+    <link from="clock.8th" to="arp.in" />
+    <link from="arp.note" to="synth.note" />
+    <link from="synth.out" to="master.in" />
+  </links>
+</patch>

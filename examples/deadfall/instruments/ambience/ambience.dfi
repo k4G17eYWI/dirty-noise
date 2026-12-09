@@ -1,8 +1,0 @@
-<!-- A multi-sample texture set. `note` is a placeholder. The granular devices of the patches play its files by
-     their addresses, such as instruments/ambience/wind.ogg. -->
-<instrument>
-  <sample file="wind.ogg" note="C4" />
-  <sample file="rain.ogg" note="C4" />
-  <sample file="windy_rain.ogg" note="C4" />
-  <sample file="anna_rumble.ogg" note="C4" />
-</instrument>

@@ -1,4 +1,0 @@
-<!-- Single-sample bass (one wav, resampled by note vs the A1 root). -->
-<instrument>
-  <sample file="bass1.ogg" note="A1" />
-</instrument>

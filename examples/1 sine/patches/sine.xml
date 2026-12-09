@@ -1,0 +1,16 @@
+<patch format="1">
+  <devices>
+    <keyboard id="keys" low="C3" octaves="2" />
+    <synth id="synth" source="sine" voices="8" attack="0.01" decay="0.2" sustain="0.8" release="0.3" gain="0.15" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="keys" pos="-148,-2" />
+    <node id="synth" pos="0,2" />
+    <node id="master" pos="148,2" />
+  </visuals>
+  <links>
+    <link from="keys.note" to="synth.note" />
+    <link from="synth.out" to="master.in" />
+  </links>
+</patch>

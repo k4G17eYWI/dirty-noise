@@ -1,5 +1,0 @@
-<!-- Bell layers (both rooted at A#7; a note picks one at random). -->
-<instrument>
-  <sample file="bell1.ogg" note="A#7" />
-  <sample file="bell2.ogg" note="A#7" />
-</instrument>

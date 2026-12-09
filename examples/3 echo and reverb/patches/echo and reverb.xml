@@ -1,0 +1,22 @@
+<patch format="1">
+  <devices>
+    <keyboard id="keys" low="C3" octaves="2" />
+    <synth id="pluck" source="sine" voices="8" attack="0.002" decay="0.3" sustain="0" release="0.1" gain="0.2" />
+    <echo id="echo" time="0.375" feedback="0.45" level="0.5" />
+    <reverb id="reverb" room="0.75" damp="0.5" wet="0.3" />
+    <global-out id="master" />
+  </devices>
+  <visuals>
+    <node id="keys" pos="-343,4" />
+    <node id="pluck" pos="-195,8" />
+    <node id="echo" pos="-67,-9" />
+    <node id="reverb" pos="143,-9" />
+    <node id="master" pos="343,8" />
+  </visuals>
+  <links>
+    <link from="keys.note" to="pluck.note" />
+    <link from="pluck.out" to="echo.in" />
+    <link from="echo.out" to="reverb.in" />
+    <link from="reverb.out" to="master.in" />
+  </links>
+</patch>
